@@ -1,0 +1,446 @@
+//
+//  ModulesView.swift
+//  Anywhere
+//
+//  Created by NodePassProject on 11/14/26.
+//
+
+import SwiftUI
+import UniformTypeIdentifiers
+import AnywhereCore
+import AnywhereData
+
+enum ModuleRuleSetReference: Hashable, Identifiable {
+    case routing(UUID)
+    case mitm(UUID)
+
+    var id: Self { self }
+}
+
+struct ModulesView: View {
+    @Environment(\.dismiss) private var dismiss
+    @Environment(Operations.self) private var operations
+    @Environment(ModuleStore.self) private var moduleStore
+    @Environment(MITMRuleSetStore.self) private var mitmRuleSetStore
+
+    @State private var selectedModuleId: UUID?
+    @State private var editedRuleSet: ModuleRuleSetReference?
+    @State private var draftBeforeEditing: ModulesDraft?
+    @State private var revision = 0
+
+    @State private var draft = ModulesDraft()
+    @State private var initialDraft = ModulesDraft()
+
+    @State private var showFileImporter = false
+    @State private var importError: String?
+
+    @State private var showSubscribeAlert = false
+    @State private var subscribeURL = ""
+    @State private var subscribeError: String?
+
+    var body: some View {
+        NavigationSplitView(columnVisibility: .constant(.all)) {
+            List(selection: $selectedModuleId) {
+                ForEach(draft.modules) { module in
+                    moduleLabel(for: module)
+                }
+                .onMove { source, destination in
+                    draft.modules.move(fromOffsets: source, toOffset: destination)
+                }
+            }
+            .safeAreaInset(edge: .bottom, spacing: 0) {
+                sidebarBar
+            }
+            .sheetSplitViewSidebarWidth()
+            .toolbar(removing: .sidebarToggle)
+        } detail: {
+            Form {
+                detailSections
+            }
+            .formStyle(.grouped)
+            .sheetSplitViewDetailWidth()
+            .overlay {
+                if draft.modules.isEmpty {
+                    ContentUnavailableView {
+                        Label("No Modules", systemImage: "shippingbox")
+                    }
+                }
+            }
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button("Cancel") {
+                        dismiss()
+                    }
+                    .keyboardShortcut(.cancelAction)
+                }
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Done") {
+                        save()
+                        dismiss()
+                    }
+                    .keyboardShortcut(.defaultAction)
+                }
+            }
+            .onAppear { loadInitial() }
+        }
+        .sheetSplitViewFrame()
+        .fileImporter(
+            isPresented: $showFileImporter,
+            allowedContentTypes: [UTType(filenameExtension: "amod") ?? .data]
+        ) { result in
+            handleFileImport(result)
+        }
+        .alert("Import Failed", isPresented: Binding(
+            get: { importError != nil },
+            set: { if !$0 { importError = nil } }
+        )) {
+            Button("OK") { importError = nil }
+        } message: {
+            Text(importError ?? "")
+        }
+        .alert("Subscribe Module", isPresented: $showSubscribeAlert) {
+            TextField("Anywhere Module URL", text: $subscribeURL)
+                .autocorrectionDisabled()
+            Button("Subscribe") {
+                subscribe(to: subscribeURL)
+            }
+            Button("Cancel", role: .cancel) {}
+        }
+        .alert("Subscription Failed", isPresented: Binding(
+            get: { subscribeError != nil },
+            set: { if !$0 { subscribeError = nil } }
+        )) {
+            Button("OK") { subscribeError = nil }
+        } message: {
+            Text(subscribeError ?? "")
+        }
+        .sheet(item: $editedRuleSet) {
+            draftBeforeEditing = nil
+        } content: { ruleSet in
+            ruleSetEditor(for: ruleSet)
+        }
+    }
+
+    // MARK: - Sidebar
+
+    private func moduleLabel(for module: ModuleDraft) -> some View {
+        HStack(spacing: 10) {
+            ModuleIconView(iconLight: module.module.iconLight, iconDark: module.module.iconDark)
+            Text(module.name(fallback: String(localized: "Module")))
+                .lineLimit(1)
+        }
+        .tag(module.id)
+        .contextMenu {
+            Button("Delete", role: .destructive) {
+                removeModule(module.id)
+            }
+        }
+    }
+
+    private var sidebarBar: some View {
+        HStack(spacing: 2) {
+            Menu {
+                Button("Add Module", systemImage: "plus") {
+                    add(Module(name: String(localized: "Module")))
+                }
+                Button("Import Module", systemImage: "square.and.arrow.down") {
+                    importError = nil
+                    showFileImporter = true
+                }
+                Button("Subscribe Module", systemImage: "link") {
+                    subscribeURL = ""
+                    showSubscribeAlert = true
+                }
+                if let module = selectedModule?.wrappedValue, !module.isSubscribed, module.ruleSetCount < Module.maxRuleSetCount {
+                    Divider()
+                    Button("Add Routing Rule Set", systemImage: "plus") {
+                        addRoutingRuleSet(to: module.id)
+                    }
+                    Button("Add MITM Rule Set", systemImage: "plus") {
+                        addMITMRuleSet(to: module.id)
+                    }
+                }
+            } label: {
+                Label("Add", systemImage: "plus")
+                    .labelStyle(.iconOnly)
+            }
+            .menuStyle(.borderlessButton)
+            .menuIndicator(.hidden)
+            .fixedSize()
+            Button {
+                if let selectedModuleId {
+                    removeModule(selectedModuleId)
+                }
+            } label: {
+                Label("Delete", systemImage: "minus")
+                    .labelStyle(.iconOnly)
+                    .frame(width: 24, height: 22)
+                    .contentShape(.rect)
+            }
+            .disabled(selectedModule == nil)
+            Spacer()
+        }
+        .font(.system(size: 12, weight: .semibold))
+        .buttonStyle(.borderless)
+        .padding(.horizontal, 14)
+        .padding(.vertical, 10)
+    }
+
+    // MARK: - Detail
+
+    @ViewBuilder
+    private var detailSections: some View {
+        if let module = selectedModule {
+            let moduleId = module.wrappedValue.id
+            ModuleDetailView(
+                draft: module,
+                showsMITMDisabledNote: !mitmRuleSetStore.isEnabled,
+                assignment: assignment(for:),
+                edit: { edit($0) },
+                remove: { removeRuleSet($0, from: moduleId) },
+                update: isStored(moduleId) ? { try await update(moduleId) } : nil
+            )
+            .id(moduleId)
+        }
+    }
+
+    // MARK: - Rule Set Editor
+
+    private func ruleSetEditor(for reference: ModuleRuleSetReference) -> some View {
+        Form {
+            if let module = selectedModule {
+                switch reference {
+                case .routing(let ruleSetId):
+                    if let ruleSet = routingRuleSet(ruleSetId, in: module) {
+                        CustomRuleSetDetailView(
+                            name: ruleSet.name,
+                            rules: ruleSet.ruleDrafts,
+                            assignment: assignment(for: ruleSetId),
+                            isNameDisabled: module.wrappedValue.isSubscribed,
+                            isReadOnly: module.wrappedValue.isSubscribed
+                        )
+                    }
+                case .mitm(let ruleSetId):
+                    if let ruleSet = mitmRuleSet(ruleSetId, in: module) {
+                        MITMRuleSetDetailView(
+                            name: ruleSet.name,
+                            isEnabled: ruleSet.enabled,
+                            domainSuffixes: ruleSet.domainSuffixes,
+                            rules: ruleSet.rules,
+                            isNameDisabled: isStored(mitmRuleSet: ruleSetId, in: module.wrappedValue.id),
+                            isReadOnly: module.wrappedValue.isSubscribed,
+                            showsMITMDisabledNote: !mitmRuleSetStore.isEnabled
+                        )
+                        .id(revision)
+                    }
+                }
+            }
+        }
+        .formStyle(.grouped)
+        .frame(width: 480, height: 440)
+        .toolbar {
+            if let module = selectedModule?.wrappedValue, !module.isSubscribed {
+                ToolbarItem(placement: .destructiveAction) {
+                    Button("Delete", role: .destructive) {
+                        removeRuleSet(reference, from: module.id)
+                    }
+                }
+            }
+            ToolbarItem(placement: .cancellationAction) {
+                Button("Cancel") {
+                    if let draftBeforeEditing {
+                        draft = draftBeforeEditing
+                    }
+                    editedRuleSet = nil
+                }
+                .keyboardShortcut(.cancelAction)
+            }
+            ToolbarItem(placement: .confirmationAction) {
+                Button("Done") {
+                    editedRuleSet = nil
+                }
+                .keyboardShortcut(.defaultAction)
+            }
+        }
+    }
+
+    private func edit(_ ruleSet: ModuleRuleSetReference, restoringOnCancel snapshot: ModulesDraft? = nil) {
+        draftBeforeEditing = snapshot ?? draft
+        editedRuleSet = ruleSet
+    }
+
+    private var selectedModule: Binding<ModuleDraft>? {
+        guard let id = selectedModuleId,
+              let current = draft.modules.first(where: { $0.id == id }) else { return nil }
+        return Binding {
+            draft.modules.first { $0.id == id } ?? current
+        } set: { newValue in
+            guard let index = draft.modules.firstIndex(where: { $0.id == id }) else { return }
+            draft.modules[index] = newValue
+        }
+    }
+
+    private func routingRuleSet(_ id: UUID, in module: Binding<ModuleDraft>) -> Binding<ModuleRoutingRuleSetDraft>? {
+        guard let current = module.wrappedValue.routingRuleSets.first(where: { $0.id == id }) else { return nil }
+        return Binding {
+            module.wrappedValue.routingRuleSets.first { $0.id == id } ?? current
+        } set: { newValue in
+            guard let index = module.wrappedValue.routingRuleSets.firstIndex(where: { $0.id == id }) else { return }
+            module.wrappedValue.routingRuleSets[index] = newValue
+        }
+    }
+
+    private func mitmRuleSet(_ id: UUID, in module: Binding<ModuleDraft>) -> Binding<ModuleMITMRuleSet>? {
+        guard let current = module.wrappedValue.module.mitmRuleSet(id: id) else { return nil }
+        return Binding {
+            module.wrappedValue.module.mitmRuleSet(id: id) ?? current
+        } set: { newValue in
+            guard let index = module.wrappedValue.module.mitmRuleSets.firstIndex(where: { $0.id == id }) else { return }
+            module.wrappedValue.module.mitmRuleSets[index] = newValue
+        }
+    }
+
+    private func assignment(for ruleSetId: UUID) -> Binding<String?> {
+        Binding {
+            draft.assignments[ruleSetId.uuidString]
+        } set: { newValue in
+            draft.assignments[ruleSetId.uuidString] = newValue
+        }
+    }
+
+    private func isStored(_ moduleId: UUID) -> Bool {
+        initialDraft.modules.contains { $0.id == moduleId }
+    }
+
+    private func isStored(mitmRuleSet ruleSetId: UUID, in moduleId: UUID) -> Bool {
+        initialDraft.modules.first { $0.id == moduleId }?.module.mitmRuleSet(id: ruleSetId) != nil
+    }
+
+    // MARK: - Editing
+
+    private func add(_ module: Module, routingSeeds: [UUID: String] = [:]) {
+        draft.modules.append(ModuleDraft(module))
+        for (ruleSetId, assignment) in routingSeeds where module.routingRuleSet(id: ruleSetId) != nil {
+            draft.assignments[ruleSetId.uuidString] = assignment
+        }
+        selectedModuleId = module.id
+    }
+
+    private func addRoutingRuleSet(to moduleId: UUID) {
+        guard let index = draft.modules.firstIndex(where: { $0.id == moduleId }) else { return }
+        let ruleSet = ModuleRoutingRuleSet(name: String(localized: "Rule Set"))
+        let snapshot = draft
+        draft.modules[index].routingRuleSets.append(ModuleRoutingRuleSetDraft(ruleSet))
+        edit(.routing(ruleSet.id), restoringOnCancel: snapshot)
+    }
+
+    private func addMITMRuleSet(to moduleId: UUID) {
+        guard let index = draft.modules.firstIndex(where: { $0.id == moduleId }) else { return }
+        let ruleSet = ModuleMITMRuleSet(name: String(localized: "Rule Set"))
+        let snapshot = draft
+        draft.modules[index].module.mitmRuleSets.append(ruleSet)
+        edit(.mitm(ruleSet.id), restoringOnCancel: snapshot)
+    }
+
+    private func removeModule(_ id: UUID) {
+        guard let index = draft.modules.firstIndex(where: { $0.id == id }) else { return }
+        for ruleSet in draft.modules[index].routingRuleSets {
+            draft.assignments[ruleSet.id.uuidString] = nil
+        }
+        draft.modules.remove(at: index)
+        if selectedModuleId == id {
+            selectedModuleId = draft.modules.first?.id
+        }
+    }
+
+    private func removeRuleSet(_ ruleSet: ModuleRuleSetReference, from moduleId: UUID) {
+        guard let index = draft.modules.firstIndex(where: { $0.id == moduleId }),
+              !draft.modules[index].isSubscribed else { return }
+        switch ruleSet {
+        case .routing(let ruleSetId):
+            draft.modules[index].routingRuleSets.removeAll { $0.id == ruleSetId }
+            draft.assignments[ruleSetId.uuidString] = nil
+        case .mitm(let ruleSetId):
+            draft.modules[index].module.mitmRuleSets.removeAll { $0.id == ruleSetId }
+        }
+        if editedRuleSet == ruleSet {
+            editedRuleSet = nil
+        }
+    }
+
+    private func update(_ moduleId: UUID) async throws {
+        let updated = try await operations.modules.refresh(id: moduleId)
+        let assignments = moduleStore.routingRuleSetAssignments
+        initialDraft.replaceModule(with: updated, storedAssignments: assignments, keepingEdits: false)
+        draft.replaceModule(with: updated, storedAssignments: assignments, keepingEdits: true)
+        revision += 1
+        draftBeforeEditing = nil
+        if selectedModuleId == moduleId {
+            switch editedRuleSet {
+            case .routing(let ruleSetId):
+                if updated.routingRuleSet(id: ruleSetId) == nil { editedRuleSet = nil }
+            case .mitm(let ruleSetId):
+                if updated.mitmRuleSet(id: ruleSetId) == nil { editedRuleSet = nil }
+            case nil:
+                break
+            }
+        }
+    }
+
+    // MARK: - Import
+
+    private func handleFileImport(_ result: Result<URL, Error>) {
+        do {
+            let url = try result.get()
+            guard url.pathExtension.lowercased() == "amod" else {
+                importError = String(localized: "Invalid Anywhere Module File.")
+                return
+            }
+            let accessing = url.startAccessingSecurityScopedResource()
+            defer { if accessing { url.stopAccessingSecurityScopedResource() } }
+            let data = try Data(contentsOf: url)
+            guard let body = String(data: data, encoding: .utf8) else {
+                importError = String(localized: "Unknown content.")
+                return
+            }
+            let base = url.deletingPathExtension().lastPathComponent
+            let made = try ModuleOperations.makeModule(from: body, fallbackName: base.isEmpty ? "Imported" : base)
+            add(made.module, routingSeeds: made.routingSeeds)
+        } catch {
+            importError = error.localizedDescription
+        }
+    }
+
+    private func subscribe(to rawValue: String) {
+        guard let url = Module.validSubscriptionURL(from: rawValue) else {
+            subscribeError = String(localized: "Invalid Anywhere Module URL.")
+            return
+        }
+        Task {
+            do {
+                let body = try await ModuleOperations.fetchBody(from: url)
+                let made = try ModuleOperations.makeModule(
+                    from: body,
+                    fallbackName: ModuleOperations.fallbackName(for: url),
+                    subscriptionURL: url
+                )
+                add(made.module, routingSeeds: made.routingSeeds)
+            } catch {
+                subscribeError = error.localizedDescription
+            }
+        }
+    }
+
+    // MARK: - Persistence
+
+    private func loadInitial() {
+        draft = ModulesDraft(store: moduleStore)
+        initialDraft = draft
+        selectedModuleId = draft.modules.first?.id
+    }
+
+    private func save() {
+        guard draft != initialDraft else { return }
+        draft.store(changesFrom: initialDraft, in: moduleStore, using: operations.modules)
+    }
+}

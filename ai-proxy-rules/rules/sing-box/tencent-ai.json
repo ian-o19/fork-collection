@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "api.hunyuan.cloud.tencent.com",
+        "hunyuan.tencentcloudapi.com",
+        "tokenhub-intl.tencentmaas.com",
+        "tokenhub.tencentmaas.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "hunyuan.tencent.com",
+        "yuanbao.tencent.com",
+        "yuanqi.tencent.com"
+      ]
+    }
+  ]
+}

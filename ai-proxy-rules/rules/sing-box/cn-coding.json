@@ -1,0 +1,70 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "agent.xfyun.cn",
+        "api.kimi.ai",
+        "bailian.console.aliyun.com",
+        "console.xfyun.cn",
+        "dashscope-intl.aliyuncs.com",
+        "dashscope.aliyuncs.com",
+        "maas-api.cn-huabei-1.xf-yun.com",
+        "maas-coding-api.cn-huabei-1.xf-yun.com",
+        "maas-token-api-lac.xf-yun.com",
+        "maas-token-api.cn-huabei-1.xf-yun.com",
+        "maas.xfyun.cn",
+        "qodercn-jb.oss-cn-hangzhou.aliyuncs.com",
+        "spark-api-open.xf-yun.com",
+        "spark-api.xf-yun.com",
+        "spark-openapi-n.cn-huabei-1.xf-yun.com",
+        "sso.xfyun.cn",
+        "token-plan.ap-southeast-1.maas.aliyuncs.com",
+        "token-plan.cn-beijing.maas.aliyuncs.com",
+        "token-plan.maas.qianwenaiapi.com",
+        "token-plan.maas.qwencloudapi.com",
+        "xingchen-api.xf-yun.com",
+        "xinghuo.xfyun.cn"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "coze.cn",
+        "cozeapp.net",
+        "cozebaas.cn",
+        "cozebuild.com",
+        "cozecdn.com",
+        "cozedeploy.com",
+        "cozefn.cn",
+        "cozeide.cn",
+        "cozesdk.com",
+        "doudou.com",
+        "kimi.com",
+        "longcat.ai",
+        "longcat.chat",
+        "longcat.com",
+        "marscode.cn",
+        "marscode.com.cn",
+        "mcbaas.work",
+        "mcdemo.show",
+        "mchost.guru",
+        "mcprev.cn",
+        "moonshot.ai",
+        "moonshot.cn",
+        "qianwen.aliyun.com",
+        "qianwen.com",
+        "qoder.cn",
+        "qoder.com.cn",
+        "qwen.ai",
+        "qwenlm.ai",
+        "tcwqqdy.guru",
+        "tongyi.aliyun.com",
+        "tongyi.com",
+        "trae.cn",
+        "trae.com.cn",
+        "trae.guru",
+        "yoma.cn"
+      ]
+    }
+  ]
+}
