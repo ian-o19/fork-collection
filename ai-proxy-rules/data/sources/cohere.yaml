@@ -1,0 +1,11 @@
+provider: cohere
+name: Cohere
+description: Cohere AI services.
+categories:
+  - model
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - cohere.ai
+        - cohere.com

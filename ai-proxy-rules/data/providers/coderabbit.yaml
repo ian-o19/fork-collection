@@ -1,0 +1,12 @@
+provider: coderabbit
+name: CodeRabbit
+description: CodeRabbit AI code review.
+categories:
+  - coding
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - coderabbit.ai

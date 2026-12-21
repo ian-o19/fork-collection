@@ -1,0 +1,7 @@
+# AI Proxy Rules - Cloudflare AI
+# Cloudflare AI Gateway and Workers AI services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,api.cloudflare.com,cloudflare-ai
+HOST-SUFFIX,ai.cloudflare.com,cloudflare-ai

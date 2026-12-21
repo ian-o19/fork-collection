@@ -1,0 +1,12 @@
+provider: fireworks-ai
+name: Fireworks AI
+description: Fireworks AI inference and developer services.
+categories:
+  - model
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - fireworks.ai

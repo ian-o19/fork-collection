@@ -1,0 +1,16 @@
+provider: jetbrains-ai
+name: JetBrains AI
+description: JetBrains AI Assistant / Junie / Grazie.
+categories:
+  - coding
+aliases:
+  - grazie
+  - junie
+sources:
+  - name: v2fly
+    type: remote-text
+    url: https://cdn.jsdelivr.net/gh/v2fly/domain-list-community@master/data/jetbrains-ai
+    parser: domain-list-community
+groups:
+  - name: Core
+    fromSource: true

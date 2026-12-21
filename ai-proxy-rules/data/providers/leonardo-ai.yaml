@@ -1,0 +1,12 @@
+provider: leonardo-ai
+name: Leonardo AI
+description: Leonardo AI image generation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - leonardo.ai

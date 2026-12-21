@@ -1,0 +1,12 @@
+provider: lovable
+name: Lovable
+description: Lovable AI app builder.
+categories:
+  - coding
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - lovable.dev

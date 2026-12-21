@@ -1,0 +1,10 @@
+provider: leonardo-ai
+name: Leonardo AI
+description: Leonardo AI image generation.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - leonardo.ai

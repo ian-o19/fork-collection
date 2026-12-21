@@ -1,0 +1,8 @@
+provider: jasper
+name: Jasper
+description: Jasper AI marketing / writing assistant.
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - jasper.ai

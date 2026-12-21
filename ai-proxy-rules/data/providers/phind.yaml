@@ -1,0 +1,11 @@
+provider: phind
+name: Phind
+description: Phind AI search for developers.
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - phind.com

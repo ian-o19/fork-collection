@@ -1,0 +1,10 @@
+# AI Proxy Rules - Xiaomi AI
+# Xiaomi AI and MiMo services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_suffix_set:
+  - "miaibox.com"
+  - "mimo.mi.com"
+  - "mimo.xiaomi.com"
+  - "xiaoaiassist.com"
+  - "xiaomimimo.com"

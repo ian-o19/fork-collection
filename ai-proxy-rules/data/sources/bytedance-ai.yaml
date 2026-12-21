@@ -1,0 +1,31 @@
+provider: bytedance-ai
+name: ByteDance AI
+description: ByteDance AI products overseas (Trae, Coze, MarsCode, Cici).
+categories:
+  - coding
+aliases:
+  - trae
+  - coze
+  - marscode
+  - cici
+sources:
+  - name: skywalkerji
+    type: remote-text
+    url: https://cdn.jsdelivr.net/gh/SkywalkerJi/Clash-Rules@master/AI/Trae.yaml
+    parser: clash-yaml
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - cici.com
+        - ciciai.com
+        - ciciaicdn.com
+        - coze.com
+        - marscode.com
+        - trae.ai
+    fromSource: true
+patch:
+  remove:
+    domainSuffix:
+      - trae.com.cn
+      - tron.jiyunhudong.com

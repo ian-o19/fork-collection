@@ -1,0 +1,10 @@
+provider: ollama
+name: Ollama
+description: Ollama (run open-source LLMs locally).
+categories:
+  - model
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - ollama.com

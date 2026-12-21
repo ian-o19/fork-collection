@@ -1,0 +1,13 @@
+provider: black-forest-labs
+name: Black Forest Labs
+description: Black Forest Labs / FLUX image generation.
+categories:
+  - media
+aliases:
+  - flux
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - bfl.ai

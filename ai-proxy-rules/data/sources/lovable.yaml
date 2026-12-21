@@ -1,0 +1,10 @@
+provider: lovable
+name: Lovable
+description: Lovable AI app builder.
+categories:
+  - coding
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - lovable.dev

@@ -1,0 +1,12 @@
+provider: clipdrop
+name: ClipDrop
+description: ClipDrop (Stability AI image editing tools).
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - clipdrop.co

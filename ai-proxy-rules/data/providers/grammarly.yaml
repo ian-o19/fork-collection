@@ -1,0 +1,11 @@
+provider: grammarly
+name: Grammarly
+description: Grammarly AI writing assistant.
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - grammarly.com

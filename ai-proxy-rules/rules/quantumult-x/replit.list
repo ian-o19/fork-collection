@@ -1,0 +1,10 @@
+# AI Proxy Rules - Replit
+# Replit AI Agent, Assistant, workspace, and app deployment services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,repl.co,replit
+HOST-SUFFIX,repl.it,replit
+HOST-SUFFIX,replit.app,replit
+HOST-SUFFIX,replit.com,replit
+HOST-SUFFIX,replit.dev,replit

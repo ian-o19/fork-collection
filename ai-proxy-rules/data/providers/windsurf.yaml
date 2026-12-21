@@ -1,0 +1,20 @@
+provider: windsurf
+name: Windsurf
+description: Windsurf (formerly Codeium) AI IDE.
+categories:
+  - coding
+aliases:
+  - codeium
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - codeium.com
+        - codeiumdata.com
+        - windsurf.build
+        - windsurf.com
+      processName:
+        - Windsurf
+        - Windsurf.exe
+        - windsurf

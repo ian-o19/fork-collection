@@ -1,0 +1,12 @@
+provider: descript
+name: Descript
+description: Descript AI audio / video editor.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - descript.com

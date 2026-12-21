@@ -1,0 +1,121 @@
+# AI Proxy Rules - China AI Model Services
+# Aggregated cn model AI provider rules.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Alibaba AI / Core
+HOST,bailian.console.aliyun.com,cn-model
+HOST,dashscope-intl.aliyuncs.com,cn-model
+HOST,dashscope.aliyuncs.com,cn-model
+HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,cn-model
+HOST,token-plan.ap-southeast-1.maas.aliyuncs.com,cn-model
+HOST,token-plan.cn-beijing.maas.aliyuncs.com,cn-model
+HOST,token-plan.maas.qianwenaiapi.com,cn-model
+HOST,token-plan.maas.qwencloudapi.com,cn-model
+HOST-SUFFIX,qianwen.aliyun.com,cn-model
+HOST-SUFFIX,qianwen.com,cn-model
+HOST-SUFFIX,qoder.cn,cn-model
+HOST-SUFFIX,qoder.com.cn,cn-model
+HOST-SUFFIX,qwen.ai,cn-model
+HOST-SUFFIX,qwenlm.ai,cn-model
+HOST-SUFFIX,tongyi.aliyun.com,cn-model
+HOST-SUFFIX,tongyi.com,cn-model
+
+# Baidu AI / Core
+HOST,ernie.baidu.com,cn-model
+HOST,qianfan.baidubce.com,cn-model
+HOST,yiyan.baidu.com,cn-model
+
+# DeepSeek / Core
+HOST-SUFFIX,deepseek.com,cn-model
+HOST-SUFFIX,deepseeksvc.com,cn-model
+
+# Huawei Cloud MaaS / Core
+HOST,api.modelarts-maas.com,cn-model
+
+# iFLYTEK AI / Core
+HOST,agent.xfyun.cn,cn-model
+HOST,maas-api.cn-huabei-1.xf-yun.com,cn-model
+HOST,maas-coding-api.cn-huabei-1.xf-yun.com,cn-model
+HOST,maas-token-api-lac.xf-yun.com,cn-model
+HOST,maas-token-api.cn-huabei-1.xf-yun.com,cn-model
+HOST,maas.xfyun.cn,cn-model
+HOST,spark-api-open.xf-yun.com,cn-model
+HOST,spark-api.xf-yun.com,cn-model
+HOST,spark-openapi-n.cn-huabei-1.xf-yun.com,cn-model
+HOST,xingchen-api.xf-yun.com,cn-model
+HOST,xinghuo.xfyun.cn,cn-model
+
+# iFLYTEK AI / Authentication
+HOST,console.xfyun.cn,cn-model
+HOST,sso.xfyun.cn,cn-model
+
+# LongCat / Core
+HOST-SUFFIX,longcat.ai,cn-model
+HOST-SUFFIX,longcat.chat,cn-model
+HOST-SUFFIX,longcat.com,cn-model
+
+# MiniMax / Core
+HOST,api.minimax.io,cn-model
+HOST,api.minimaxi.com,cn-model
+HOST-SUFFIX,hailuoai.com,cn-model
+HOST-SUFFIX,xingyeai.com,cn-model
+
+# ModelScope / Core
+HOST,api-inference.modelscope.ai,cn-model
+HOST-SUFFIX,modelscope.cn,cn-model
+HOST-SUFFIX,modelscope.com,cn-model
+
+# Moonshot AI / Core
+HOST,api.kimi.ai,cn-model
+HOST-SUFFIX,kimi.com,cn-model
+HOST-SUFFIX,moonshot.ai,cn-model
+HOST-SUFFIX,moonshot.cn,cn-model
+
+# PPIO / Core
+HOST-SUFFIX,ppio.cn,cn-model
+HOST-SUFFIX,ppio.com,cn-model
+
+# SiliconFlow / Core
+HOST-SUFFIX,siliconflow.cn,cn-model
+HOST-SUFFIX,siliconflow.com,cn-model
+
+# StepFun / Core
+HOST-SUFFIX,stepfun.ai,cn-model
+HOST-SUFFIX,stepfun.com,cn-model
+
+# Tencent AI / Core
+HOST,api.hunyuan.cloud.tencent.com,cn-model
+HOST,hunyuan.tencentcloudapi.com,cn-model
+HOST,tokenhub-intl.tencentmaas.com,cn-model
+HOST,tokenhub.tencentmaas.com,cn-model
+HOST-SUFFIX,hunyuan.tencent.com,cn-model
+HOST-SUFFIX,yuanbao.tencent.com,cn-model
+HOST-SUFFIX,yuanqi.tencent.com,cn-model
+
+# Volcengine AI / Core
+HOST,ark.cn-beijing.volces.com,cn-model
+HOST-SUFFIX,doubao.com,cn-model
+
+# Xiaomi AI / Core
+HOST-SUFFIX,miaibox.com,cn-model
+HOST-SUFFIX,mimo.mi.com,cn-model
+HOST-SUFFIX,mimo.xiaomi.com,cn-model
+HOST-SUFFIX,xiaoaiassist.com,cn-model
+HOST-SUFFIX,xiaomimimo.com,cn-model
+
+# Youdao AI / Core
+HOST,ai.youdao.com,cn-model
+HOST,openapi.youdao.com,cn-model
+HOST,qanything.ai,cn-model
+HOST,qanything.youdao.com,cn-model
+HOST,tokenplan.youdao.com,cn-model
+
+# Youdao AI / Resources
+HOST,aicloud-fe.ydstatic.com,cn-model
+
+# Zhipu AI / Core
+HOST-SUFFIX,bigmodel.cn,cn-model
+HOST-SUFFIX,chatglm.cn,cn-model
+HOST-SUFFIX,z.ai,cn-model
+HOST-SUFFIX,zhipuai.cn,cn-model
+HOST-SUFFIX,zhipucn.com,cn-model

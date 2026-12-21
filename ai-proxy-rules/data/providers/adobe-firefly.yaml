@@ -1,0 +1,13 @@
+provider: adobe-firefly
+name: Adobe Firefly
+description: Adobe Firefly image/video generation (Firefly entry only; shared Adobe CDNs not included).
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - firefly.adobe.com
+        - firefly.adobe.io

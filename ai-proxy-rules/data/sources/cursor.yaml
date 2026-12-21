@@ -1,0 +1,18 @@
+provider: cursor
+name: Cursor
+description: Cursor AI code editor.
+categories:
+  - coding
+sources:
+  - name: v2fly
+    type: remote-text
+    url: https://cdn.jsdelivr.net/gh/v2fly/domain-list-community@master/data/cursor
+    parser: domain-list-community
+groups:
+  - name: Core
+    include:
+      processName:
+        - Cursor.exe
+        - Cursor
+        - cursor
+    fromSource: true

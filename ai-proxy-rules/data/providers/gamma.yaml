@@ -1,0 +1,11 @@
+provider: gamma
+name: Gamma
+description: Gamma AI presentation / slides.
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - gamma.app

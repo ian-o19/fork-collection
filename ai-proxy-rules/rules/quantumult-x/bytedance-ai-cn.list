@@ -1,0 +1,26 @@
+# AI Proxy Rules - ByteDance AI (China)
+# ByteDance AI products for mainland China (Trae, MarsCode, and Coze).
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,coze.cn,bytedance-ai-cn
+HOST-SUFFIX,cozeapp.net,bytedance-ai-cn
+HOST-SUFFIX,cozebaas.cn,bytedance-ai-cn
+HOST-SUFFIX,cozebuild.com,bytedance-ai-cn
+HOST-SUFFIX,cozecdn.com,bytedance-ai-cn
+HOST-SUFFIX,cozedeploy.com,bytedance-ai-cn
+HOST-SUFFIX,cozefn.cn,bytedance-ai-cn
+HOST-SUFFIX,cozeide.cn,bytedance-ai-cn
+HOST-SUFFIX,cozesdk.com,bytedance-ai-cn
+HOST-SUFFIX,doudou.com,bytedance-ai-cn
+HOST-SUFFIX,marscode.cn,bytedance-ai-cn
+HOST-SUFFIX,marscode.com.cn,bytedance-ai-cn
+HOST-SUFFIX,mcbaas.work,bytedance-ai-cn
+HOST-SUFFIX,mcdemo.show,bytedance-ai-cn
+HOST-SUFFIX,mchost.guru,bytedance-ai-cn
+HOST-SUFFIX,mcprev.cn,bytedance-ai-cn
+HOST-SUFFIX,tcwqqdy.guru,bytedance-ai-cn
+HOST-SUFFIX,trae.cn,bytedance-ai-cn
+HOST-SUFFIX,trae.com.cn,bytedance-ai-cn
+HOST-SUFFIX,trae.guru,bytedance-ai-cn
+HOST-SUFFIX,yoma.cn,bytedance-ai-cn

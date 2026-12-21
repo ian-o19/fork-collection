@@ -1,0 +1,77 @@
+provider: anthropic
+name: Anthropic
+description: Anthropic and Claude services.
+categories:
+  - coding
+  - model
+aliases:
+  - claude
+  - claude-code
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - anthropic.com
+        - anthropic.com.cn
+        - antspace.dev
+        - clau.de
+        - claude.ai
+        - claude.app
+        - claude.com
+        - claude.new
+        - claude.site
+        - claudemcpclient.com
+        - claudemcpcontent.com
+        - claudepages.dev
+        - claudestudio.com
+        - claudeusercontent.com
+        - modelcontextprotocol.com
+        - modelcontextprotocol.io
+        - modelcontextprotocol.net
+        - modelcontextprotocol.org
+      processName:
+        - Claude
+        - Claude.exe
+        - claude
+        - claude.exe
+        - cowork-svc.exe
+  - name: Network
+    rules:
+      ipCidr:
+        - 160.79.104.0/21
+      ipCidr6:
+        - 2607:6bc0::/32
+      asn:
+        - 399358
+  - name: Third-Party
+    rules:
+      domain:
+        - anthropic-com.ghost.io
+        - anthropic.auth0.com
+        - anthropic.com.cdn.cloudflare.net
+        - browser-intake-us5-datadoghq.com
+        - cdn.growthbook.io
+        - cdn.usefathom.com
+        - servd-anthropic-website.b-cdn.net
+        - storage.googleapis.com
+      domainSuffix:
+        - ant.dev
+        - anthropic.team
+        - chatbotclaude.com
+        - claude.dev
+        - claudeacademy.com
+        - intercom.io
+        - intercomcdn.com
+        - interface.feedback
+        - lcicat.org
+        - lcicollections.org
+        - mcpservertest.online
+        - muthos.com
+        - sentry.io
+        - sillylittleguy.org
+        - statsigapi.net
+      domainKeyword:
+        - datadog
+        - sentry
+        - sift

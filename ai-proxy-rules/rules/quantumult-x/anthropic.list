@@ -1,0 +1,56 @@
+# AI Proxy Rules - Anthropic
+# Anthropic and Claude services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,anthropic.com,anthropic
+HOST-SUFFIX,anthropic.com.cn,anthropic
+HOST-SUFFIX,antspace.dev,anthropic
+HOST-SUFFIX,clau.de,anthropic
+HOST-SUFFIX,claude.ai,anthropic
+HOST-SUFFIX,claude.app,anthropic
+HOST-SUFFIX,claude.com,anthropic
+HOST-SUFFIX,claude.new,anthropic
+HOST-SUFFIX,claude.site,anthropic
+HOST-SUFFIX,claudemcpclient.com,anthropic
+HOST-SUFFIX,claudemcpcontent.com,anthropic
+HOST-SUFFIX,claudepages.dev,anthropic
+HOST-SUFFIX,claudestudio.com,anthropic
+HOST-SUFFIX,claudeusercontent.com,anthropic
+HOST-SUFFIX,modelcontextprotocol.com,anthropic
+HOST-SUFFIX,modelcontextprotocol.io,anthropic
+HOST-SUFFIX,modelcontextprotocol.net,anthropic
+HOST-SUFFIX,modelcontextprotocol.org,anthropic
+
+# Network
+IP-CIDR,160.79.104.0/21,anthropic,no-resolve
+IP6-CIDR,2607:6bc0::/32,anthropic,no-resolve
+IP-ASN,399358,anthropic,no-resolve
+
+# Third-Party
+HOST,anthropic-com.ghost.io,anthropic
+HOST,anthropic.auth0.com,anthropic
+HOST,anthropic.com.cdn.cloudflare.net,anthropic
+HOST,browser-intake-us5-datadoghq.com,anthropic
+HOST,cdn.growthbook.io,anthropic
+HOST,cdn.usefathom.com,anthropic
+HOST,servd-anthropic-website.b-cdn.net,anthropic
+HOST,storage.googleapis.com,anthropic
+HOST-SUFFIX,ant.dev,anthropic
+HOST-SUFFIX,anthropic.team,anthropic
+HOST-SUFFIX,chatbotclaude.com,anthropic
+HOST-SUFFIX,claude.dev,anthropic
+HOST-SUFFIX,claudeacademy.com,anthropic
+HOST-SUFFIX,intercom.io,anthropic
+HOST-SUFFIX,intercomcdn.com,anthropic
+HOST-SUFFIX,interface.feedback,anthropic
+HOST-SUFFIX,lcicat.org,anthropic
+HOST-SUFFIX,lcicollections.org,anthropic
+HOST-SUFFIX,mcpservertest.online,anthropic
+HOST-SUFFIX,muthos.com,anthropic
+HOST-SUFFIX,sentry.io,anthropic
+HOST-SUFFIX,sillylittleguy.org,anthropic
+HOST-SUFFIX,statsigapi.net,anthropic
+HOST-KEYWORD,datadog,anthropic
+HOST-KEYWORD,sentry,anthropic
+HOST-KEYWORD,sift,anthropic

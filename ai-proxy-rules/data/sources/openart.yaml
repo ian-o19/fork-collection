@@ -1,0 +1,10 @@
+provider: openart
+name: OpenArt
+description: OpenArt AI image generation.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - openart.ai

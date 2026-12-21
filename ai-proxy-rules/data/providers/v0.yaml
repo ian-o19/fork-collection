@@ -1,0 +1,14 @@
+provider: v0
+name: v0
+description: Vercel v0 (UI generation).
+categories:
+  - coding
+aliases:
+  - vercel-v0
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - v0.app
+        - v0.dev

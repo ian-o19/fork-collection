@@ -1,0 +1,10 @@
+provider: clipdrop
+name: ClipDrop
+description: ClipDrop (Stability AI image editing tools).
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - clipdrop.co

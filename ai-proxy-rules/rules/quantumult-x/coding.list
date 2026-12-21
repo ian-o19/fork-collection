@@ -1,0 +1,409 @@
+# AI Proxy Rules - AI Coding Tools
+# Aggregated coding AI provider rules.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Alibaba AI / Core
+HOST,bailian.console.aliyun.com,coding
+HOST,dashscope-intl.aliyuncs.com,coding
+HOST,dashscope.aliyuncs.com,coding
+HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,coding
+HOST,token-plan.ap-southeast-1.maas.aliyuncs.com,coding
+HOST,token-plan.cn-beijing.maas.aliyuncs.com,coding
+HOST,token-plan.maas.qianwenaiapi.com,coding
+HOST,token-plan.maas.qwencloudapi.com,coding
+HOST-SUFFIX,qianwen.aliyun.com,coding
+HOST-SUFFIX,qianwen.com,coding
+HOST-SUFFIX,qoder.cn,coding
+HOST-SUFFIX,qoder.com.cn,coding
+HOST-SUFFIX,qwen.ai,coding
+HOST-SUFFIX,qwenlm.ai,coding
+HOST-SUFFIX,tongyi.aliyun.com,coding
+HOST-SUFFIX,tongyi.com,coding
+
+# Amazon Q Developer / Core
+HOST,aws-language-servers.us-east-1.amazonaws.com,coding
+HOST,aws-toolkit-language-servers.amazonaws.com,coding
+HOST,client-telemetry.us-east-1.amazonaws.com,coding
+HOST,codewhisperer.us-east-1.amazonaws.com,coding
+HOST,cognito-identity.us-east-1.amazonaws.com,coding
+HOST,idetoolkits-hostedfiles.amazonaws.com,coding
+HOST,idetoolkits.amazonwebservices.com,coding
+HOST,q-developer-integration.us-east-1.api.aws,coding
+HOST-SUFFIX,aws.dev,coding
+HOST-SUFFIX,awsapps.com,coding
+HOST-SUFFIX,awsstatic.com,coding
+HOST-SUFFIX,console.aws.a2z.com,coding
+HOST-SUFFIX,q.eu-central-1.amazonaws.com,coding
+HOST-SUFFIX,q.us-east-1.amazonaws.com,coding
+HOST-SUFFIX,sso.amazonaws.com,coding
+
+# Anthropic / Core
+HOST-SUFFIX,anthropic.com,coding
+HOST-SUFFIX,anthropic.com.cn,coding
+HOST-SUFFIX,antspace.dev,coding
+HOST-SUFFIX,clau.de,coding
+HOST-SUFFIX,claude.ai,coding
+HOST-SUFFIX,claude.app,coding
+HOST-SUFFIX,claude.com,coding
+HOST-SUFFIX,claude.new,coding
+HOST-SUFFIX,claude.site,coding
+HOST-SUFFIX,claudemcpclient.com,coding
+HOST-SUFFIX,claudemcpcontent.com,coding
+HOST-SUFFIX,claudepages.dev,coding
+HOST-SUFFIX,claudestudio.com,coding
+HOST-SUFFIX,claudeusercontent.com,coding
+HOST-SUFFIX,modelcontextprotocol.com,coding
+HOST-SUFFIX,modelcontextprotocol.io,coding
+HOST-SUFFIX,modelcontextprotocol.net,coding
+HOST-SUFFIX,modelcontextprotocol.org,coding
+
+# Anthropic / Network
+IP-CIDR,160.79.104.0/21,coding,no-resolve
+IP6-CIDR,2607:6bc0::/32,coding,no-resolve
+IP-ASN,399358,coding,no-resolve
+
+# Anthropic / Third-Party
+HOST,anthropic-com.ghost.io,coding
+HOST,anthropic.auth0.com,coding
+HOST,anthropic.com.cdn.cloudflare.net,coding
+HOST,browser-intake-us5-datadoghq.com,coding
+HOST,cdn.growthbook.io,coding
+HOST,cdn.usefathom.com,coding
+HOST,servd-anthropic-website.b-cdn.net,coding
+HOST,storage.googleapis.com,coding
+HOST-SUFFIX,ant.dev,coding
+HOST-SUFFIX,anthropic.team,coding
+HOST-SUFFIX,chatbotclaude.com,coding
+HOST-SUFFIX,claude.dev,coding
+HOST-SUFFIX,claudeacademy.com,coding
+HOST-SUFFIX,intercom.io,coding
+HOST-SUFFIX,intercomcdn.com,coding
+HOST-SUFFIX,interface.feedback,coding
+HOST-SUFFIX,lcicat.org,coding
+HOST-SUFFIX,lcicollections.org,coding
+HOST-SUFFIX,mcpservertest.online,coding
+HOST-SUFFIX,muthos.com,coding
+HOST-SUFFIX,sentry.io,coding
+HOST-SUFFIX,sillylittleguy.org,coding
+HOST-SUFFIX,statsigapi.net,coding
+HOST-KEYWORD,datadog,coding
+HOST-KEYWORD,sentry,coding
+HOST-KEYWORD,sift,coding
+
+# Augment Code / Core
+HOST-SUFFIX,augmentcode.com,coding
+
+# Bolt.new / Core
+HOST-SUFFIX,bolt.new,coding
+
+# ByteDance AI / Core
+HOST-SUFFIX,abtestvm-sg.bytedance.com,coding
+HOST-SUFFIX,bytegate-sg.byteintlapi.com,coding
+HOST-SUFFIX,byteoversea.com,coding
+HOST-SUFFIX,cici.com,coding
+HOST-SUFFIX,ciciai.com,coding
+HOST-SUFFIX,ciciaicdn.com,coding
+HOST-SUFFIX,coze.com,coding
+HOST-SUFFIX,lf3-static.bytednsdoc.com,coding
+HOST-SUFFIX,marscode.com,coding
+HOST-SUFFIX,sf16-short-sg.bytedapm.com,coding
+HOST-SUFFIX,starling.zijieapi.com,coding
+HOST-SUFFIX,trae-api-sg.mchost.guru,coding
+HOST-SUFFIX,trae.ai,coding
+HOST-SUFFIX,tron-sg.bytelemon.com,coding
+
+# ByteDance AI (China) / Core
+HOST-SUFFIX,coze.cn,coding
+HOST-SUFFIX,cozeapp.net,coding
+HOST-SUFFIX,cozebaas.cn,coding
+HOST-SUFFIX,cozebuild.com,coding
+HOST-SUFFIX,cozecdn.com,coding
+HOST-SUFFIX,cozedeploy.com,coding
+HOST-SUFFIX,cozefn.cn,coding
+HOST-SUFFIX,cozeide.cn,coding
+HOST-SUFFIX,cozesdk.com,coding
+HOST-SUFFIX,doudou.com,coding
+HOST-SUFFIX,marscode.cn,coding
+HOST-SUFFIX,marscode.com.cn,coding
+HOST-SUFFIX,mcbaas.work,coding
+HOST-SUFFIX,mcdemo.show,coding
+HOST-SUFFIX,mchost.guru,coding
+HOST-SUFFIX,mcprev.cn,coding
+HOST-SUFFIX,tcwqqdy.guru,coding
+HOST-SUFFIX,trae.cn,coding
+HOST-SUFFIX,trae.com.cn,coding
+HOST-SUFFIX,trae.guru,coding
+HOST-SUFFIX,yoma.cn,coding
+
+# Cline / Core
+HOST-SUFFIX,cline.bot,coding
+
+# CodeRabbit / Core
+HOST-SUFFIX,coderabbit.ai,coding
+
+# Command Code / Core
+HOST-SUFFIX,commandcode.ai,coding
+
+# Continue / Core
+HOST-SUFFIX,continue.dev,coding
+
+# Copilot / Core
+HOST,copilot-reports.github.com,coding
+HOST,location.microsoft.com,coding
+HOST,odc.officeapps.live.com,coding
+HOST,sydney.bing.com,coding
+HOST-SUFFIX,copilot.cloud.microsoft,coding
+HOST-SUFFIX,copilot.com,coding
+HOST-SUFFIX,copilot.microsoft.com,coding
+HOST-SUFFIX,githubcopilot.com,coding
+
+# Copilot / Realtime
+HOST,production-copilot-host-austriaeast.webpubsub.azure.com,coding
+HOST,production-copilot-host-centralus-02.webpubsub.azure.com,coding
+HOST,production-copilot-host-centralus.webpubsub.azure.com,coding
+HOST,production-copilot-host-eastasia.webpubsub.azure.com,coding
+HOST,production-copilot-host-westus.webpubsub.azure.com,coding
+HOST,production-copilot-host-westus3.webpubsub.azure.com,coding
+HOST,production-copilot-host.webpubsub.azure.com,coding
+
+# Copilot / Third-Party
+HOST,api.msn.com,coding
+HOST,assets.msn.com,coding
+HOST,bing-shopping.microsoft-falcon.io,coding
+HOST,challenges.cloudflare.com,coding
+HOST,copilot-proxy.githubusercontent.com,coding
+HOST,copilot-workspace.githubnext.com,coding
+HOST,copilotprodattachments.blob.core.windows.net,coding
+HOST,default.exp-tas.com,coding
+HOST,edgeservices.bing.com,coding
+HOST,gateway.bingviz.microsoft.net,coding
+HOST,gateway.bingviz.microsoftapp.net,coding
+HOST,origin-tracker.githubusercontent.com,coding
+
+# CrewAI / Core
+HOST-SUFFIX,crewai.com,coding
+
+# Cursor / Core
+HOST-SUFFIX,cursor-cdn.com,coding
+HOST-SUFFIX,cursor.com,coding
+HOST-SUFFIX,cursor.sh,coding
+HOST-SUFFIX,cursorapi.com,coding
+HOST-SUFFIX,cursorvm.com,coding
+
+# Devin / Core
+HOST-SUFFIX,devin.ai,coding
+
+# Dify / Core
+HOST-SUFFIX,dify.ai,coding
+
+# Factory / Core
+HOST-SUFFIX,factory.ai,coding
+
+# Google AI / Core
+HOST-SUFFIX,ai.google.dev,coding
+HOST-SUFFIX,ai.studio,coding
+HOST-SUFFIX,aistudio.google.com,coding
+HOST-SUFFIX,antigravity.google,coding
+HOST-SUFFIX,antigravity.google.com,coding
+HOST-SUFFIX,bard.google.com,coding
+HOST-SUFFIX,deepmind.com,coding
+HOST-SUFFIX,deepmind.google,coding
+HOST-SUFFIX,gemini.google,coding
+HOST-SUFFIX,gemini.google.com,coding
+HOST-SUFFIX,generativeai.google,coding
+HOST-SUFFIX,generativelanguage.googleapis.com,coding
+HOST-SUFFIX,notebooklm.google,coding
+HOST-SUFFIX,notebooklm.google.com,coding
+
+# Google AI / Third-Party
+HOST,aicode.clients.google.com,coding
+HOST,aicode.clients6.google.com,coding
+HOST,alkalicore-pa.clients.google.com,coding
+HOST,alkalicore-pa.clients6.google.com,coding
+HOST,alkalimakersuite-pa.clients.google.com,coding
+HOST,alkalimakersuite-pa.clients6.google.com,coding
+HOST,antigravity-pa.googleapis.com,coding
+HOST,antigravity.googleapis.com,coding
+HOST,antigravity.static.usercontent.goog,coding
+HOST,appsgenaiserver-pa.clients.google.com,coding
+HOST,appsgenaiserver-pa.clients6.google.com,coding
+HOST,appsgenaiserver-pa.googleapis.com,coding
+HOST,cloudaicompanion.googleapis.com,coding
+HOST,cloudcode-pa.googleapis.com,coding
+HOST,daily-cloudcode-pa.googleapis.com,coding
+HOST,geminiweb-pa.clients.google.com,coding
+HOST,geminiweb-pa.clients6.google.com,coding
+HOST,notebooklm-pa.googleapis.com,coding
+HOST,notebooklm.googleapis.com,coding
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,coding
+HOST,webchannel-alkalimakersuite-pa.clients6.google.com,coding
+HOST-SUFFIX,aicode.googleapis.com,coding
+HOST-SUFFIX,aida.googleapis.com,coding
+HOST-SUFFIX,aisandbox-pa.googleapis.com,coding
+HOST-SUFFIX,antigravity-unleash.goog,coding
+HOST-SUFFIX,flow.google,coding
+HOST-SUFFIX,flow.google.com,coding
+HOST-SUFFIX,g.ai,coding
+HOST-SUFFIX,geller-pa.googleapis.com,coding
+HOST-SUFFIX,gemini.gstatic.com,coding
+HOST-SUFFIX,gemma.ai,coding
+HOST-SUFFIX,jules.google,coding
+HOST-SUFFIX,jules.google.com,coding
+HOST-SUFFIX,labs.google,coding
+HOST-SUFFIX,labs.google.com,coding
+HOST-SUFFIX,labstailwind.pa.googleapis.com,coding
+HOST-SUFFIX,makersuite.google.com,coding
+HOST-SUFFIX,notebook.google,coding
+HOST-SUFFIX,notebook.google.com,coding
+HOST-SUFFIX,opal.google,coding
+HOST-SUFFIX,opal.google.com,coding
+HOST-SUFFIX,proactivebackend-pa.googleapis.com,coding
+HOST-SUFFIX,robinfrontend-pa.googleapis.com,coding
+HOST-SUFFIX,stitch.withgoogle.com,coding
+
+# iFLYTEK AI / Core
+HOST,agent.xfyun.cn,coding
+HOST,maas-api.cn-huabei-1.xf-yun.com,coding
+HOST,maas-coding-api.cn-huabei-1.xf-yun.com,coding
+HOST,maas-token-api-lac.xf-yun.com,coding
+HOST,maas-token-api.cn-huabei-1.xf-yun.com,coding
+HOST,maas.xfyun.cn,coding
+HOST,spark-api-open.xf-yun.com,coding
+HOST,spark-api.xf-yun.com,coding
+HOST,spark-openapi-n.cn-huabei-1.xf-yun.com,coding
+HOST,xingchen-api.xf-yun.com,coding
+HOST,xinghuo.xfyun.cn,coding
+
+# iFLYTEK AI / Authentication
+HOST,console.xfyun.cn,coding
+HOST,sso.xfyun.cn,coding
+
+# JetBrains AI / Core
+HOST-SUFFIX,grazie.ai,coding
+HOST-SUFFIX,grazie.aws.intellij.net,coding
+HOST-SUFFIX,jetbrains.ai,coding
+
+# Kilo / Core
+HOST-SUFFIX,kilo.ai,coding
+HOST-SUFFIX,kilo.codes,coding
+
+# Kiro / Core
+HOST-SUFFIX,kiro.dev,coding
+
+# LangChain / Core
+HOST-SUFFIX,langchain.com,coding
+
+# LongCat / Core
+HOST-SUFFIX,longcat.ai,coding
+HOST-SUFFIX,longcat.chat,coding
+HOST-SUFFIX,longcat.com,coding
+
+# Lovable / Core
+HOST-SUFFIX,lovable.dev,coding
+
+# Manus / Core
+HOST-SUFFIX,manus.im,coding
+HOST-SUFFIX,manuscdn.com,coding
+
+# Meta AI / Core
+HOST,ai.developer.meta.com,coding
+HOST,developer.meta.com,coding
+HOST,llama.developer.meta.com,coding
+HOST-SUFFIX,ai.meta.com,coding
+HOST-SUFFIX,aidemos.meta.com,coding
+HOST-SUFFIX,atmeta.com,coding
+HOST-SUFFIX,llama.com,coding
+HOST-SUFFIX,llamameta.net,coding
+HOST-SUFFIX,meta.ai,coding
+HOST-SUFFIX,metaaiusercontent.com,coding
+HOST-SUFFIX,metaaivm.com,coding
+HOST-SUFFIX,muse.ai,coding
+HOST-SUFFIX,vibes.ai,coding
+
+# Moonshot AI / Core
+HOST,api.kimi.ai,coding
+HOST-SUFFIX,kimi.com,coding
+HOST-SUFFIX,moonshot.ai,coding
+HOST-SUFFIX,moonshot.cn,coding
+
+# OpenAI / Core
+HOST-SUFFIX,ai.com,coding
+HOST-SUFFIX,chat.com,coding
+HOST-SUFFIX,chatgpt.com,coding
+HOST-SUFFIX,chatgpt.livekit.cloud,coding
+HOST-SUFFIX,crixet.com,coding
+HOST-SUFFIX,oaistatic.com,coding
+HOST-SUFFIX,oaiusercontent.com,coding
+HOST-SUFFIX,openai.com,coding
+HOST-SUFFIX,openaiapi-site.azureedge.net,coding
+HOST-SUFFIX,openaicom.imgix.net,coding
+HOST-SUFFIX,sora.com,coding
+HOST-KEYWORD,chatgpt-async-webps-prod,coding
+HOST-KEYWORD,openai,coding
+
+# OpenAI / Network
+IP-CIDR,199.47.142.0/23,coding,no-resolve
+IP6-CIDR,2604:f20::/32,coding,no-resolve
+IP-ASN,401518,coding,no-resolve
+
+# OpenAI / Authentication
+HOST,cdn.workos.com,coding
+HOST,client-api.arkoselabs.com,coding
+HOST,forwarder.workos.com,coding
+HOST,frontend-apps-multi-region.workos.com,coding
+HOST,images.workoscdn.com,coding
+HOST,openai-api.arkoselabs.com,coding
+HOST,setup.workos.com,coding
+HOST,workos.imgix.net,coding
+
+# OpenAI / Third-Party
+HOST,api.statsig.com,coding
+HOST,js.stripe.com,coding
+HOST,openaiassets.blob.core.windows.net,coding
+HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,coding
+HOST,openaicomproductionae4b.blob.core.windows.net,coding
+HOST,production-openaicom-storage.azureedge.net,coding
+HOST-SUFFIX,chatgpt.site,coding
+HOST-SUFFIX,host.livekit.cloud,coding
+HOST-SUFFIX,oaistatsig.com,coding
+HOST-SUFFIX,openai.com.cdn.cloudflare.net,coding
+HOST-SUFFIX,openai.org,coding
+HOST-SUFFIX,openaifoundation.org,coding
+HOST-SUFFIX,openaimerge.com,coding
+HOST-SUFFIX,searchgpt.com,coding
+HOST-SUFFIX,turn.livekit.cloud,coding
+
+# OpenCode / Core
+HOST-SUFFIX,opencode.ai,coding
+
+# Qoder / Core
+HOST-SUFFIX,qoder.com,coding
+
+# Replit / Core
+HOST-SUFFIX,repl.co,coding
+HOST-SUFFIX,repl.it,coding
+HOST-SUFFIX,replit.app,coding
+HOST-SUFFIX,replit.com,coding
+HOST-SUFFIX,replit.dev,coding
+
+# Sourcegraph / Core
+HOST-SUFFIX,ampcode.com,coding
+HOST-SUFFIX,ampworkers.com,coding
+HOST-SUFFIX,cody.dev,coding
+HOST-SUFFIX,sourcegraph.com,coding
+
+# Tabnine / Core
+HOST-SUFFIX,tabnine.com,coding
+
+# v0 / Core
+HOST-SUFFIX,v0.app,coding
+HOST-SUFFIX,v0.dev,coding
+
+# Windsurf / Core
+HOST-SUFFIX,codeium.com,coding
+HOST-SUFFIX,codeiumdata.com,coding
+HOST-SUFFIX,windsurf.build,coding
+HOST-SUFFIX,windsurf.com,coding
+
+# Zed / Core
+HOST-SUFFIX,zed.dev,coding

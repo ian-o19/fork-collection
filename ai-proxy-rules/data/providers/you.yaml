@@ -1,0 +1,11 @@
+provider: you
+name: You.com
+description: You.com AI search.
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - you.com

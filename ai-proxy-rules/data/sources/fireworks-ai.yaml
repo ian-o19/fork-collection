@@ -1,0 +1,10 @@
+provider: fireworks-ai
+name: Fireworks AI
+description: Fireworks AI inference and developer services.
+categories:
+  - model
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - fireworks.ai

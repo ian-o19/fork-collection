@@ -1,0 +1,12 @@
+provider: mistral-ai
+name: Mistral AI
+description: Mistral AI (Le Chat, La Plateforme).
+categories:
+  - model
+aliases:
+  - le-chat
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - mistral.ai

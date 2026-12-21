@@ -1,0 +1,10 @@
+provider: midjourney
+name: Midjourney
+description: Midjourney AI image generation.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - midjourney.com

@@ -1,0 +1,87 @@
+# AI Proxy Rules - AI Media Tools
+# Aggregated media AI provider rules.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Adobe Firefly / Core
+HOST-SUFFIX,firefly.adobe.com,media
+HOST-SUFFIX,firefly.adobe.io,media
+
+# Black Forest Labs / Core
+HOST-SUFFIX,bfl.ai,media
+
+# Civitai / Core
+HOST-SUFFIX,civitai.com,media
+
+# ClipDrop / Core
+HOST-SUFFIX,clipdrop.co,media
+
+# ComfyUI / Core
+HOST-SUFFIX,comfy.org,media
+HOST-SUFFIX,comfyregistry.org,media
+
+# Descript / Core
+HOST-SUFFIX,descript.com,media
+
+# ElevenLabs / Core
+HOST-SUFFIX,elevenlabs.com,media
+HOST-SUFFIX,elevenlabs.io,media
+HOST-SUFFIX,elevenlabsusercontent.com,media
+
+# HeyGen / Core
+HOST-SUFFIX,heygen.com,media
+
+# Ideogram / Core
+HOST-SUFFIX,ideogram.ai,media
+
+# Leonardo AI / Core
+HOST-SUFFIX,leonardo.ai,media
+
+# Lovart / Core
+HOST-SUFFIX,lovart.ai,media
+
+# Luma AI / Core
+HOST-SUFFIX,lumalabs.ai,media
+
+# Midjourney / Core
+HOST-SUFFIX,midjourney.com,media
+
+# MiniMax / Core
+HOST,api.minimax.io,media
+HOST,api.minimaxi.com,media
+HOST-SUFFIX,hailuoai.com,media
+HOST-SUFFIX,xingyeai.com,media
+
+# OpenArt / Core
+HOST-SUFFIX,openart.ai,media
+
+# Pika / Core
+HOST-SUFFIX,pika.art,media
+
+# Recraft / Core
+HOST-SUFFIX,recraft.ai,media
+
+# Runway / Core
+HOST-SUFFIX,runway.com,media
+HOST-SUFFIX,runwayml.com,media
+
+# Stability AI / Core
+HOST-SUFFIX,stability.ai,media
+
+# Suno / Core
+HOST-SUFFIX,suno.ai,media
+HOST-SUFFIX,suno.com,media
+
+# Synthesia / Core
+HOST-SUFFIX,synthesia.io,media
+
+# Tencent AI / Core
+HOST,api.hunyuan.cloud.tencent.com,media
+HOST,hunyuan.tencentcloudapi.com,media
+HOST,tokenhub-intl.tencentmaas.com,media
+HOST,tokenhub.tencentmaas.com,media
+HOST-SUFFIX,hunyuan.tencent.com,media
+HOST-SUFFIX,yuanbao.tencent.com,media
+HOST-SUFFIX,yuanqi.tencent.com,media
+
+# Udio / Core
+HOST-SUFFIX,udio.com,media

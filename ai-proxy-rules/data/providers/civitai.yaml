@@ -1,0 +1,12 @@
+provider: civitai
+name: Civitai
+description: Civitai (open image model hub).
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - civitai.com

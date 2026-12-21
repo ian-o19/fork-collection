@@ -1,0 +1,12 @@
+provider: poe
+name: Poe
+description: Poe AI chat.
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - poe.com
+        - poecdn.net

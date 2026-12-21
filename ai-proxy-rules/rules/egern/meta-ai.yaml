@@ -1,0 +1,19 @@
+# AI Proxy Rules - Meta AI
+# Meta AI, Llama, Muse, Muse Code and Meta Model API services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_set:
+  - "ai.developer.meta.com"
+  - "developer.meta.com"
+  - "llama.developer.meta.com"
+domain_suffix_set:
+  - "ai.meta.com"
+  - "aidemos.meta.com"
+  - "atmeta.com"
+  - "llama.com"
+  - "llamameta.net"
+  - "meta.ai"
+  - "metaaiusercontent.com"
+  - "metaaivm.com"
+  - "muse.ai"
+  - "vibes.ai"

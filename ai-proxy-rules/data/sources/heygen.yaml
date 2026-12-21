@@ -1,0 +1,10 @@
+provider: heygen
+name: HeyGen
+description: HeyGen AI avatar video generation.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - heygen.com

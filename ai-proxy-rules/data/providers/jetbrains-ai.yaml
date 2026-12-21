@@ -1,0 +1,16 @@
+provider: jetbrains-ai
+name: JetBrains AI
+description: JetBrains AI Assistant / Junie / Grazie.
+categories:
+  - coding
+aliases:
+  - grazie
+  - junie
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - grazie.ai
+        - grazie.aws.intellij.net
+        - jetbrains.ai

@@ -1,0 +1,12 @@
+provider: dify
+name: Dify
+description: Dify LLM application development platform.
+categories:
+  - coding
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - dify.ai

@@ -1,0 +1,12 @@
+provider: udio
+name: Udio
+description: Udio AI music generation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - udio.com

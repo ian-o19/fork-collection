@@ -1,0 +1,15 @@
+provider: elevenlabs
+name: ElevenLabs
+description: ElevenLabs voice AI services.
+categories:
+  - media
+aliases:
+  - eleven-labs
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - elevenlabs.com
+        - elevenlabs.io
+        - elevenlabsusercontent.com

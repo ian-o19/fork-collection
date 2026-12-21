@@ -1,0 +1,10 @@
+provider: continue
+name: Continue
+description: Continue (open-source AI coding assistant).
+categories:
+  - coding
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - continue.dev

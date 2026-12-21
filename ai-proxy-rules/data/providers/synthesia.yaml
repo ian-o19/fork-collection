@@ -1,0 +1,12 @@
+provider: synthesia
+name: Synthesia
+description: Synthesia AI video avatar generation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - synthesia.io

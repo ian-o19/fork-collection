@@ -1,0 +1,12 @@
+provider: deepinfra
+name: DeepInfra
+description: DeepInfra AI inference services.
+categories:
+  - model
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - deepinfra.com

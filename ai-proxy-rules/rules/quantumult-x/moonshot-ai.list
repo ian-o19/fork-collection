@@ -1,0 +1,9 @@
+# AI Proxy Rules - Moonshot AI
+# Moonshot AI and Kimi web and API services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,api.kimi.ai,moonshot-ai
+HOST-SUFFIX,kimi.com,moonshot-ai
+HOST-SUFFIX,moonshot.ai,moonshot-ai
+HOST-SUFFIX,moonshot.cn,moonshot-ai

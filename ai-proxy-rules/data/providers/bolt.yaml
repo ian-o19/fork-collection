@@ -1,0 +1,12 @@
+provider: bolt
+name: Bolt.new
+description: StackBlitz Bolt.new (AI app builder).
+categories:
+  - coding
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - bolt.new

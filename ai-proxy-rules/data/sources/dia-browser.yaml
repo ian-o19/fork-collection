@@ -1,0 +1,9 @@
+provider: dia-browser
+name: Dia Browser
+description: The Browser Company Dia (AI-first browser).
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - diabrowser.com
+        - diabrowser.engineering

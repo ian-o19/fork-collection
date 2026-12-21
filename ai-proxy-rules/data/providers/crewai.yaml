@@ -1,0 +1,12 @@
+provider: crewai
+name: CrewAI
+description: CrewAI multi-agent framework.
+categories:
+  - coding
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - crewai.com

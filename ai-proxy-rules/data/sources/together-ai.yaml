@@ -1,0 +1,11 @@
+provider: together-ai
+name: Together AI
+description: Together AI inference and developer services.
+categories:
+  - model
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - together.ai
+        - together.xyz

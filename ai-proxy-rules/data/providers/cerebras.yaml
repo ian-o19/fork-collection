@@ -1,0 +1,12 @@
+provider: cerebras
+name: Cerebras
+description: Cerebras AI inference services.
+categories:
+  - model
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - cerebras.ai

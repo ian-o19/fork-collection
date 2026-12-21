@@ -1,0 +1,10 @@
+provider: youmind
+name: YouMind
+description: YouMind AI note-taking / knowledge workspace.
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - youmind.ai
+        - youmind.com
+        - youmind.site

@@ -1,0 +1,10 @@
+provider: tabnine
+name: Tabnine
+description: Tabnine AI coding assistant and agent services.
+categories:
+  - coding
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - tabnine.com

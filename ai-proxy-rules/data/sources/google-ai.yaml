@@ -1,0 +1,50 @@
+provider: google-ai
+name: Google AI
+description: Google AI product family (Gemini, AI Studio, NotebookLM, Labs, DeepMind, etc.).
+categories:
+  - coding
+  - model
+aliases:
+  - gemini
+  - ai-studio
+  - notebooklm
+  - antigravity
+sources:
+  - name: v2fly
+    type: remote-text
+    url: https://cdn.jsdelivr.net/gh/v2fly/domain-list-community@master/data/google-deepmind
+    parser: domain-list-community
+    importAsn: false
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - ai.google.dev
+        - ai.studio
+        - aistudio.google.com
+        - antigravity.google
+        - antigravity.google.com
+        - bard.google.com
+        - deepmind.com
+        - deepmind.google
+        - gemini.google
+        - gemini.google.com
+        - generativeai.google
+        - generativelanguage.googleapis.com
+        - notebooklm.google
+        - notebooklm.google.com
+      processName:
+        - Antigravity.exe
+        - Antigravity
+        - antigravity
+
+  - name: Third-Party
+    fromSource: true
+patch:
+  remove:
+    domainSuffix:
+      - apis.google.com
+    domainKeyword:
+      - colab
+      - developerprofiles
+      - generativelanguage

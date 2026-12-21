@@ -1,0 +1,10 @@
+provider: crewai
+name: CrewAI
+description: CrewAI multi-agent framework.
+categories:
+  - coding
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - crewai.com

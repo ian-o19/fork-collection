@@ -1,0 +1,47 @@
+provider: copilot
+name: Copilot
+description: GitHub Copilot and Microsoft Copilot services.
+categories:
+  - coding
+aliases:
+  - github-copilot
+  - microsoft-copilot
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - copilot-reports.github.com
+        - location.microsoft.com
+        - odc.officeapps.live.com
+        - sydney.bing.com
+      domainSuffix:
+        - copilot.cloud.microsoft
+        - copilot.com
+        - copilot.microsoft.com
+        - githubcopilot.com
+  - name: Realtime
+    rules:
+      domain:
+        - production-copilot-host-austriaeast.webpubsub.azure.com
+        - production-copilot-host-centralus-02.webpubsub.azure.com
+        - production-copilot-host-centralus.webpubsub.azure.com
+        - production-copilot-host-eastasia.webpubsub.azure.com
+        - production-copilot-host-westus.webpubsub.azure.com
+        - production-copilot-host-westus3.webpubsub.azure.com
+        - production-copilot-host.webpubsub.azure.com
+  - name: Third-Party
+    rules:
+      domain:
+        - api.msn.com
+        - assets.msn.com
+        - bing-shopping.microsoft-falcon.io
+        - challenges.cloudflare.com
+        - copilot-proxy.githubusercontent.com
+        - copilot-workspace.githubnext.com
+        - copilotprodattachments.blob.core.windows.net
+        - default.exp-tas.com
+        - edgeservices.bing.com
+        - gateway.bingviz.microsoft.net
+        - gateway.bingviz.microsoftapp.net
+        - origin-tracker.githubusercontent.com

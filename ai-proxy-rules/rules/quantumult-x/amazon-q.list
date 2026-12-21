@@ -1,0 +1,20 @@
+# AI Proxy Rules - Amazon Q Developer
+# Amazon Q Developer IDE assistant and coding services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,aws-language-servers.us-east-1.amazonaws.com,amazon-q
+HOST,aws-toolkit-language-servers.amazonaws.com,amazon-q
+HOST,client-telemetry.us-east-1.amazonaws.com,amazon-q
+HOST,codewhisperer.us-east-1.amazonaws.com,amazon-q
+HOST,cognito-identity.us-east-1.amazonaws.com,amazon-q
+HOST,idetoolkits-hostedfiles.amazonaws.com,amazon-q
+HOST,idetoolkits.amazonwebservices.com,amazon-q
+HOST,q-developer-integration.us-east-1.api.aws,amazon-q
+HOST-SUFFIX,aws.dev,amazon-q
+HOST-SUFFIX,awsapps.com,amazon-q
+HOST-SUFFIX,awsstatic.com,amazon-q
+HOST-SUFFIX,console.aws.a2z.com,amazon-q
+HOST-SUFFIX,q.eu-central-1.amazonaws.com,amazon-q
+HOST-SUFFIX,q.us-east-1.amazonaws.com,amazon-q
+HOST-SUFFIX,sso.amazonaws.com,amazon-q

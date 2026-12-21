@@ -1,0 +1,13 @@
+provider: suno
+name: Suno
+description: Suno AI music generation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - suno.ai
+        - suno.com

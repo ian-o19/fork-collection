@@ -1,0 +1,77 @@
+provider: openai
+name: OpenAI
+description: OpenAI and ChatGPT services.
+categories:
+  - coding
+  - model
+aliases:
+  - chatgpt
+  - codex
+sources:
+  - name: v2fly
+    type: remote-text
+    url: https://cdn.jsdelivr.net/gh/v2fly/domain-list-community@master/data/openai
+    parser: domain-list-community
+    importAsn: false
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - ai.com
+        - chat.com
+        - chatgpt.com
+        - chatgpt.livekit.cloud
+        - crixet.com
+        - oaistatic.com
+        - oaiusercontent.com
+        - openai.com
+        - openaiapi-site.azureedge.net
+        - openaicom.imgix.net
+        - sora.com
+      domainKeyword:
+        - chatgpt-async-webps-prod
+        - openai
+      processName:
+        - ChatGPT.exe
+        - ChatGPT
+        - chatgpt
+        - Codex.exe
+        - Codex
+        - codex
+
+  - name: Network
+    include:
+      asn:
+        - 401518
+      ipCidr:
+        - 199.47.142.0/23
+      ipCidr6:
+        - 2604:f20::/32
+    fromSource:
+      - ipCidr
+      - ipCidr6
+
+  # https://help.openai.com/en/articles/9247338
+  - name: Authentication
+    include:
+      domain:
+        - cdn.workos.com
+        - challenges.cloudflare.com
+        - client-api.arkoselabs.com
+        - forwarder.workos.com
+        - frontend-apps-multi-region.workos.com
+        - images.workoscdn.com
+        - openai-api.arkoselabs.com
+        - setup.workos.com
+        - workos.imgix.net
+
+  - name: Third-Party
+    include:
+      domain:
+        - api.statsig.com
+        - js.stripe.com
+      domainSuffix:
+        - intercom.io
+        - intercomcdn.com
+        - statsigapi.net
+    fromSource: true

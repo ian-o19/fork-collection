@@ -1,0 +1,10 @@
+provider: pika
+name: Pika
+description: Pika AI video generation.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - pika.art

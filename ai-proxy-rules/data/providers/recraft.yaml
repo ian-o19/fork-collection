@@ -1,0 +1,12 @@
+provider: recraft
+name: Recraft
+description: Recraft AI image / vector generation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - recraft.ai

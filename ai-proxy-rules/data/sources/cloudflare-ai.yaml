@@ -1,0 +1,16 @@
+provider: cloudflare-ai
+name: Cloudflare AI
+description: Cloudflare AI Gateway and Workers AI services.
+categories:
+  - model
+aliases:
+  - workers-ai
+  - ai-gateway
+groups:
+  - name: Core
+    include:
+      domain:
+        - api.cloudflare.com
+        - gateway.ai.cloudflare.com
+      domainSuffix:
+        - ai.cloudflare.com

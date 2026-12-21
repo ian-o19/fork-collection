@@ -1,0 +1,10 @@
+provider: openrouter
+name: OpenRouter
+description: OpenRouter AI model routing services.
+categories:
+  - model
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - openrouter.ai

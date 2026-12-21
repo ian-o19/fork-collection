@@ -1,0 +1,20 @@
+provider: windsurf
+name: Windsurf
+description: Windsurf (formerly Codeium) AI IDE.
+categories:
+  - coding
+aliases:
+  - codeium
+sources:
+  - name: v2fly
+    type: remote-text
+    url: https://cdn.jsdelivr.net/gh/v2fly/domain-list-community@master/data/windsurf
+    parser: domain-list-community
+groups:
+  - name: Core
+    include:
+      processName:
+        - Windsurf.exe
+        - Windsurf
+        - windsurf
+    fromSource: true

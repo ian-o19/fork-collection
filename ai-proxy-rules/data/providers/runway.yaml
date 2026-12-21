@@ -1,0 +1,13 @@
+provider: runway
+name: Runway
+description: Runway AI video generation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - runway.com
+        - runwayml.com

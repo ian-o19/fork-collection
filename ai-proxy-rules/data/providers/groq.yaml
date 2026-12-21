@@ -1,0 +1,12 @@
+provider: groq
+name: Groq
+description: Groq AI inference services.
+categories:
+  - model
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - groq.com

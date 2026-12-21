@@ -1,0 +1,8 @@
+# AI Proxy Rules - ModelScope
+# ModelScope model community and inference API services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,api-inference.modelscope.ai,modelscope
+HOST-SUFFIX,modelscope.cn,modelscope
+HOST-SUFFIX,modelscope.com,modelscope

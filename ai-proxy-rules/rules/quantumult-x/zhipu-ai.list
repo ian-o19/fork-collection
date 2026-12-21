@@ -1,0 +1,10 @@
+# AI Proxy Rules - Zhipu AI
+# Zhipu AI, GLM, and BigModel services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,bigmodel.cn,zhipu-ai
+HOST-SUFFIX,chatglm.cn,zhipu-ai
+HOST-SUFFIX,z.ai,zhipu-ai
+HOST-SUFFIX,zhipuai.cn,zhipu-ai
+HOST-SUFFIX,zhipucn.com,zhipu-ai

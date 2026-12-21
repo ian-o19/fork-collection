@@ -1,0 +1,13 @@
+provider: inflection
+name: Inflection / Pi
+description: Inflection AI (Pi personal chat).
+categories: []
+aliases:
+  - pi
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - inflection.ai
+        - pi.ai

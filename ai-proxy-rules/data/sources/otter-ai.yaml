@@ -1,0 +1,10 @@
+provider: otter-ai
+name: Otter.ai
+description: Otter.ai meeting transcription.
+aliases:
+  - otter
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - otter.ai

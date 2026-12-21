@@ -1,0 +1,12 @@
+provider: otter-ai
+name: Otter.ai
+description: Otter.ai meeting transcription.
+categories: []
+aliases:
+  - otter
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - otter.ai

@@ -1,0 +1,79 @@
+provider: openai
+name: OpenAI
+description: OpenAI and ChatGPT services.
+categories:
+  - coding
+  - model
+aliases:
+  - chatgpt
+  - codex
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - ai.com
+        - chat.com
+        - chatgpt.com
+        - chatgpt.livekit.cloud
+        - crixet.com
+        - oaistatic.com
+        - oaiusercontent.com
+        - openai.com
+        - openaiapi-site.azureedge.net
+        - openaicom.imgix.net
+        - sora.com
+      domainKeyword:
+        - chatgpt-async-webps-prod
+        - openai
+      processName:
+        - ChatGPT
+        - ChatGPT.exe
+        - Codex
+        - Codex.exe
+        - chatgpt
+        - codex
+  - name: Network
+    rules:
+      ipCidr:
+        - 199.47.142.0/23
+      ipCidr6:
+        - 2604:f20::/32
+      asn:
+        - 401518
+  - name: Authentication
+    rules:
+      domain:
+        - cdn.workos.com
+        - challenges.cloudflare.com
+        - client-api.arkoselabs.com
+        - forwarder.workos.com
+        - frontend-apps-multi-region.workos.com
+        - images.workoscdn.com
+        - openai-api.arkoselabs.com
+        - setup.workos.com
+        - workos.imgix.net
+  - name: Third-Party
+    rules:
+      domain:
+        - api.statsig.com
+        - js.stripe.com
+        - openaiassets.blob.core.windows.net
+        - openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+        - openaicomproductionae4b.blob.core.windows.net
+        - production-openaicom-storage.azureedge.net
+      domainSuffix:
+        - chatgpt.site
+        - host.livekit.cloud
+        - intercom.io
+        - intercomcdn.com
+        - oaistatsig.com
+        - openai.com.cdn.cloudflare.net
+        - openai.org
+        - openaifoundation.org
+        - openaimerge.com
+        - searchgpt.com
+        - statsigapi.net
+        - turn.livekit.cloud
+      domainRegex:
+        - ^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$

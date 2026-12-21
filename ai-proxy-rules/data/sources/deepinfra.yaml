@@ -1,0 +1,10 @@
+provider: deepinfra
+name: DeepInfra
+description: DeepInfra AI inference services.
+categories:
+  - model
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - deepinfra.com

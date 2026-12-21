@@ -1,0 +1,10 @@
+# AI Proxy Rules - Xiaomi AI
+# Xiaomi AI and MiMo services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,miaibox.com,xiaomi-ai
+HOST-SUFFIX,mimo.mi.com,xiaomi-ai
+HOST-SUFFIX,mimo.xiaomi.com,xiaomi-ai
+HOST-SUFFIX,xiaoaiassist.com,xiaomi-ai
+HOST-SUFFIX,xiaomimimo.com,xiaomi-ai

@@ -1,0 +1,13 @@
+provider: lmstudio
+name: LM Studio
+description: LM Studio (desktop UI for local LLMs).
+categories:
+  - model
+aliases:
+  - lm-studio
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - lmstudio.ai

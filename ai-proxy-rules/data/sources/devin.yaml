@@ -1,0 +1,10 @@
+provider: devin
+name: Devin
+description: Cognition Devin (autonomous coding agent).
+categories:
+  - coding
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - devin.ai

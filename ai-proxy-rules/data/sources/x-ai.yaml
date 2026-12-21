@@ -1,0 +1,17 @@
+provider: x-ai
+name: xAI
+description: xAI and Grok.
+aliases:
+  - grok
+sources:
+  - name: v2fly
+    type: remote-text
+    url: https://cdn.jsdelivr.net/gh/v2fly/domain-list-community@master/data/xai
+    parser: domain-list-community
+groups:
+  - name: Core
+    fromSource: true
+    include:
+      domainSuffix:
+        - grokusercontent.com
+        - spacexsi.com
