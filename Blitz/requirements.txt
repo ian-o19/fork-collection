@@ -1,0 +1,40 @@
+# Core async & network
+aiohttp==3.14.1
+aiofiles==25.1.0
+
+# CLI tools
+click==8.4.1
+
+# Utilities
+psutil==7.2.2
+python-dotenv==1.2.2
+schedule==1.2.2
+requests==2.34.2
+typing_extensions==4.15.0
+
+# Telegram Bot & QR code
+pyTelegramBotAPI==4.34.0
+qrcode==8.2
+pypng==0.20220715.0
+pillow==12.2.0
+
+# Cache / misc
+propcache==0.5.2
+
+# Database
+pymongo==4.17.0
+
+# Hysteria2 API
+hysteria2-api==0.1.3
+
+# Web panel (FastAPI stack)
+fastapi==0.128.0
+Jinja2==3.1.6
+python-multipart==0.0.31
+hypercorn==0.18.0
+pydantic==2.12.5
+pydantic-settings==2.12.0
+annotated-types==0.7.0
+
+# SSL / ACME management
+certbot==5.6.0
