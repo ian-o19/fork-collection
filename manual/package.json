@@ -1,0 +1,49 @@
+{
+  "name": "manual",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "docusaurus": "docusaurus",
+    "start": "docusaurus start",
+    "build": "docusaurus build",
+    "swizzle": "docusaurus swizzle",
+    "deploy": "docusaurus deploy",
+    "clear": "docusaurus clear",
+    "serve": "docusaurus serve",
+    "write-translations": "docusaurus write-translations",
+    "write-heading-ids": "docusaurus write-heading-ids"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.29.7",
+    "@docusaurus/core": "^3.10.2",
+    "@docusaurus/plugin-pwa": "^3.10.2",
+    "@docusaurus/preset-classic": "^3.10.2",
+    "@easyops-cn/docusaurus-search-local": "^0.55.3",
+    "@mdx-js/react": "^3.1.1",
+    "clsx": "^2.1.1",
+    "prism-react-renderer": "^2.4.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.5%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "resolutions": {
+    "express/path-to-regexp": "0.1.13",
+    "serialize-javascript": "^7.0.5",
+    "@easyops-cn/docusaurus-search-local/@docusaurus/plugin-content-docs": "^3.10.2",
+    "@easyops-cn/docusaurus-search-local/@docusaurus/theme-translations": "^3.10.2",
+    "@easyops-cn/docusaurus-search-local/@docusaurus/utils": "^3.10.2",
+    "@easyops-cn/docusaurus-search-local/@docusaurus/utils-common": "^3.10.2",
+    "@easyops-cn/docusaurus-search-local/@docusaurus/utils-validation": "^3.10.2"
+  }
+}

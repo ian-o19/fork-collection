@@ -1,6 +1,6 @@
 # Fork 快照合集
 
-Ian（ian-o19）49 個 fork 的程式碼快照，依分類 → 倉庫 → 上游整理。快照日期：2026-12-21。
+Ian（ian-o19）50 個 fork 的程式碼快照，依分類 → 倉庫 → 上游整理。快照日期：2026-12-21（manual 於 2026-12-22 補入）。
 
 - 每個子目錄保留原倉庫的 LICENSE，授權以各子目錄為準。
 - 這是手動快照，不會自動跟上游同步；上游更新時需重新快照。比對基準是下方與 `manifests/` 記錄的 commit 與 SHA-256。
@@ -22,6 +22,7 @@ Ian（ian-o19）49 個 fork 的程式碼快照，依分類 → 倉庫 → 上游
 | [AndroidLibXrayLite](https://github.com/ian-o19/AndroidLibXrayLite) | [2dust/AndroidLibXrayLite](https://github.com/2dust/AndroidLibXrayLite) | `2588aa7d8eb8` | [專屬倉庫](https://github.com/ian-o19/fork-collection-AndroidLibXrayLite) |
 | [v2ray-core](https://github.com/ian-o19/v2ray-core) | [v2fly/v2ray-core](https://github.com/v2fly/v2ray-core) | `1d5839f89560` | [v2ray-core/](./v2ray-core/) |
 | [surfboard](https://github.com/ian-o19/surfboard) | [getsurfboard/surfboard](https://github.com/getsurfboard/surfboard) | `4ad978c1fad5` | [surfboard/](./surfboard/) |
+| [manual](https://github.com/ian-o19/manual) | [getsurfboard/manual](https://github.com/getsurfboard/manual) | `059ed60ad34e` | [manual/](./manual/) |
 
 ## 規則集
 
