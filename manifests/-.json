@@ -382,5 +382,11 @@
    "sha256": "45d654295ba9b9045a01addcbf90895e243977257986a593038632c9c1792866",
    "utf8": true
   }
+ ],
+ "excluded": [
+  {
+   "path": "202304/源489.json",
+   "reason": "HTTP 413 request body too large on push (4,764,263 bytes; JSON escaping exceeds MCP push limit). Full content in ian-o19/- fork."
+  }
  ]
 }
