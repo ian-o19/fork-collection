@@ -1,6 +1,6 @@
 # Fork 快照合集
 
-Ian（ian-o19）50 個 fork 的程式碼快照，依分類 → 倉庫 → 上游整理。快照日期：2026-12-21（manual 於 2026-12-22 補入）。
+Ian（ian-o19）54 個 fork 的程式碼快照，依分類 → 倉庫 → 上游整理。快照日期：2026-12-21（manual 於 2026-12-22 補入；Qure、-、wool_scripts、lige_icon 於 2026-12-23 補入）。
 
 - 每個子目錄保留原倉庫的 LICENSE，授權以各子目錄為準。
 - 這是手動快照，不會自動跟上游同步；上游更新時需重新快照。比對基準是下方與 `manifests/` 記錄的 commit 與 SHA-256。
@@ -53,6 +53,10 @@ Ian（ian-o19）50 個 fork 的程式碼快照，依分類 → 倉庫 → 上游
 | [For-own-use](https://github.com/ian-o19/For-own-use) | [Tartarus2014/For-own-use](https://github.com/Tartarus2014/For-own-use) | `9899229f4f93` | [For-own-use/](./For-own-use/) |
 | [uBlock](https://github.com/ian-o19/uBlock) | [gorhill/uBlock](https://github.com/gorhill/uBlock) | `5f4b98cf0e1e` | [專屬倉庫](https://github.com/ian-o19/fork-collection-uBlock) |
 | [mini](https://github.com/ian-o19/mini) | [Orz-3/mini](https://github.com/Orz-3/mini) | `0e2bab71d8db` | [mini/](./mini/) |
+| [Qure](https://github.com/ian-o19/Qure) | [Koolson/Qure](https://github.com/Koolson/Qure) | `4ec0bc969be9` | [Qure/](./Qure/) |
+| [-](https://github.com/ian-o19/-) | [weigeshen/-](https://github.com/weigeshen/-) | `4e1161687a38` | [-/](./-/) |
+| [wool_scripts](https://github.com/ian-o19/wool_scripts) | [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) | `4eb469822dfe` | [wool_scripts/](./wool_scripts/) |
+| [lige_icon](https://github.com/ian-o19/lige_icon) | [lige47/lige_icon](https://github.com/lige47/lige_icon) | `935020a34e7a` | [lige_icon/](./lige_icon/) |
 
 ## AI 工具
 

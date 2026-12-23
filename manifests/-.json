@@ -1,0 +1,386 @@
+{
+ "name": "-",
+ "upstream": "weigeshen/-",
+ "commit": "4e1161687a3812c356ee408a023a1005a26f0879",
+ "dedicated_repo": null,
+ "files": [
+  {
+   "path": "20230306/219精简小说源.json",
+   "size": 2378928,
+   "sha256": "c97b13d3d724c31aba8744b51697b0f73818a1ebd88ea2ddbc7f64a268ea04f7",
+   "utf8": true
+  },
+  {
+   "path": "20230306/24漫画源.json",
+   "size": 135587,
+   "sha256": "57ccfd764c3c0f1d72b3d20e3970c11e5f4a5ebe8fb1aa42b5ad3a1fdfbb597d",
+   "utf8": true
+  },
+  {
+   "path": "20230306/Yudu01",
+   "size": 7,
+   "sha256": "73f4beb1af17978fc4f318f647b59ef18de90d58d83927385f635859bf85d48d",
+   "utf8": true
+  },
+  {
+   "path": "20230306/书源1351.json",
+   "size": 7542346,
+   "sha256": "45c3d9be55e8b3418e88807176d181e83c7fd1f5c586674cccf3f4a5d5ab0b9e",
+   "utf8": true
+  },
+  {
+   "path": "20230306/分流规则.txt",
+   "size": 1954,
+   "sha256": "65ea415bbf210035131e67bd6c1e35dd6b66e6b26e3d1268d6ef2b5858ab5aaa",
+   "utf8": true
+  },
+  {
+   "path": "20230306/合集1353源.json",
+   "size": 7521819,
+   "sha256": "d5e4d363aa8337aa6dbdb058455a82c0b5d56902bdd49f6450860133fb19ce4c",
+   "utf8": true
+  },
+  {
+   "path": "20230306/听书源➠手动校验.json",
+   "size": 22258,
+   "sha256": "5f7ebda8ccdabaad336f0483c97025c94be2209ea705dd478ace8aba8e4b7d98",
+   "utf8": true
+  },
+  {
+   "path": "20230306/听书音乐源30.json",
+   "size": 101513,
+   "sha256": "b8e1c9d71383d8403f54ec4108d5363af2e725018471d19a9d000ccd4a4b3ae3",
+   "utf8": true
+  },
+  {
+   "path": "20230306/多多漫画待修复.json",
+   "size": 1696,
+   "sha256": "0489f394187e52b301127c057c5e16e5f181e1cd3e324a6f48e96e7a45618fa8",
+   "utf8": true
+  },
+  {
+   "path": "20230306/小说源144.json",
+   "size": 3401794,
+   "sha256": "1e8e82d65198c75297f93070fc98795816f6018c4ab1827b002fbd8300778659",
+   "utf8": true
+  },
+  {
+   "path": "20230306/常用漫画源.json",
+   "size": 131635,
+   "sha256": "f7432374aab9aa06bb248e12d65950bd528b680d268fcdbe000937adac103ecb",
+   "utf8": true
+  },
+  {
+   "path": "20230306/漫画128精校,去重.json",
+   "size": 645300,
+   "sha256": "3d67a3f62526fb3d6f89c776b935c2d16e77c30dc5f2075995c2c5d19671dabf",
+   "utf8": true
+  },
+  {
+   "path": "20230306/漫画源103.json",
+   "size": 601965,
+   "sha256": "938a0d221275ef382dc3e89b101ed6032666a20ecc0fcc04f168fb3616baacba",
+   "utf8": true
+  },
+  {
+   "path": "20230306/精分组1299.json",
+   "size": 7764880,
+   "sha256": "a571dddadcfec58e8a77be93a106bab1b1880f77c461d44e7414000e064bdace",
+   "utf8": true
+  },
+  {
+   "path": "20230306/精分组1416.json",
+   "size": 8451187,
+   "sha256": "810790892253607513762f52cd3d7e0362539ce3b6a65031718a9f69fb7ce271",
+   "utf8": true
+  },
+  {
+   "path": "20230306/精选269源.json",
+   "size": 2969160,
+   "sha256": "9ab9e3f01ac344f50986369606d2799823e66e185242a86240abf88594b2c8b7",
+   "utf8": true
+  },
+  {
+   "path": "20230306/精选去重分组325源.json",
+   "size": 3407333,
+   "sha256": "c397199a2d672c25e21260407f92106bac0ba9ea4cfe59c6878e604776d17e44",
+   "utf8": true
+  },
+  {
+   "path": "20230306/精选去重分组464源.json",
+   "size": 3955991,
+   "sha256": "15ed0641cfe651451186b8c53ef0655722198977c14252b01f5c6086f93340ac",
+   "utf8": true
+  },
+  {
+   "path": "20230306/论坛分享1596.json",
+   "size": 8205617,
+   "sha256": "a455e5c91848e3236260c4afab6680f182763b6118b3af853833ae1925fc16d5",
+   "utf8": true
+  },
+  {
+   "path": "20230306/香色闺阁593源.xbs",
+   "size": 5049856,
+   "sha256": "a1159a17f1936c8378863263fb614fd5050b3e36beb139e3cbfa7e92195fd7d1",
+   "utf8": false
+  },
+  {
+   "path": "202304/1252源.json",
+   "size": 8778908,
+   "sha256": "ede0fc8a10590ec37d921a5d661ebcaee77c6e617f9c541709137f95f7686f45",
+   "utf8": true
+  },
+  {
+   "path": "202304/yuan",
+   "size": 4,
+   "sha256": "507ecec77606834e810ca78349198e4b523a3e7f5bfb9352721f0006a6f7c787",
+   "utf8": true
+  },
+  {
+   "path": "202304/源489.json",
+   "size": 4764263,
+   "sha256": "af41966ab9d1443dfcef8e349d8fbdc1ca69c11f62bc9950e03e61e3850dfb6f",
+   "utf8": true
+  },
+  {
+   "path": "202304/源阅1189.json",
+   "size": 7221833,
+   "sha256": "ee12865e5cc5f459dab21c039e2d5ade2cc4b4b86ed4e805d12c066e6352ddaa",
+   "utf8": true
+  },
+  {
+   "path": "968 书源合集.json",
+   "size": 6097465,
+   "sha256": "39b235d198e71fa1d2f598d5a58bd80c37df86c69b2c5e69926b5b14961f05b1",
+   "utf8": true
+  },
+  {
+   "path": "Liantiong.js",
+   "size": 104215,
+   "sha256": "1bd50a6a2c53ab0733ba70460a6dace53ab17ea0e1d9ecc4fdaa2edc5691471d",
+   "utf8": true
+  },
+  {
+   "path": "Loon/ntPlayer&vip.plugin",
+   "size": 818,
+   "sha256": "389fb7b9da330273b20a5563de89312ebd25a4cbfa606c51b28bd82cb03d103d",
+   "utf8": true
+  },
+  {
+   "path": "Loon/yuedufenliu.list",
+   "size": 4212,
+   "sha256": "4178796496ae389dfc30bf18670a121f853799296b78d8c3219b8c8eea9d8a04",
+   "utf8": true
+  },
+  {
+   "path": "Loon/喜马拉雅&vip.plugin",
+   "size": 2703,
+   "sha256": "c62a0c5f77b831c2a923672ab0706808b6b82314eb53eeb4b3303df6377fa1ae",
+   "utf8": true
+  },
+  {
+   "path": "Loon/阿里云盘&vip.plugin",
+   "size": 2546,
+   "sha256": "bdbb0348c45c2687a6eff612e3c93bf3a31f1b19390c3fc67c4cf9b5957d89c4",
+   "utf8": true
+  },
+  {
+   "path": "README.md",
+   "size": 4360,
+   "sha256": "c1590723bb013f2d3c3cc0e48da7ec3356eec452cebfc4bdcfe96fd2939eb14b",
+   "utf8": true
+  },
+  {
+   "path": "Stash/yuedufenliu.list",
+   "size": 4667,
+   "sha256": "eeb7b95c5108593ba7a8b83c2b3e6b4d008fbdb45695c8e18ee69afb4a87e249",
+   "utf8": true
+  },
+  {
+   "path": "Surge/README.md",
+   "size": 111,
+   "sha256": "1e1456bba4b59c4d16be65608829d4091c114179bddb26e5265b4d1ac4a7bb58",
+   "utf8": true
+  },
+  {
+   "path": "Surge/Surge-Family¹.conf",
+   "size": 13635,
+   "sha256": "27267c96d28d8187933cf7a191d42d0d6fc48aeae2966952c1ee4b0ea1c0f1a8",
+   "utf8": true
+  },
+  {
+   "path": "Surge/TuPian/IMG_4589.jpeg",
+   "size": 83775,
+   "sha256": "3107ec8c3a482e510a3ceeeb9e5a3212452a12caffd0b6322b691797223f0e62",
+   "utf8": false
+  },
+  {
+   "path": "Surge/TuPian/IMG_4591.jpeg",
+   "size": 209347,
+   "sha256": "12ad147e0cb09b8ece7fe5f37ae705ac2e6caa532e57edc24a23de33a7070a64",
+   "utf8": false
+  },
+  {
+   "path": "Surge/TuPian/IMG_4635.png",
+   "size": 467213,
+   "sha256": "311a1e111d4def52b04c63d8406d412a10d473d1cbcdc971579fd450bf030212",
+   "utf8": false
+  },
+  {
+   "path": "Surge/TuPian/README.md",
+   "size": 8,
+   "sha256": "d874bcbf5127a3b3d5cf1b05c8f0671e9638aff5276129ea01fa5f83b2da5a37",
+   "utf8": true
+  },
+  {
+   "path": "Surge/mokuai/Alidns.sgmodule",
+   "size": 673,
+   "sha256": "b999bffb5de176f543a749c9eb64c1237c15f5f1184d6507479fea628b05e75e",
+   "utf8": true
+  },
+  {
+   "path": "Surge/mokuai/CaiYunTianQi.sgmodule",
+   "size": 323,
+   "sha256": "bea6ab5430b64a4afcaeef15011228527aea03b89ab0bbc3cc3570b15d5634ab",
+   "utf8": true
+  },
+  {
+   "path": "Surge/mokuai/Stream-All.js",
+   "size": 10879,
+   "sha256": "ad19d21852687af9c7797ab4128421b4e8300e467508a1e99f6744d15df5ff7f",
+   "utf8": true
+  },
+  {
+   "path": "Surge/mokuai/Streaming_Media_Unlock.sgmodule",
+   "size": 1248,
+   "sha256": "35ad3621f5706fced60283022a5c0c5f0501552e69b73d81d15f6fcfcbc17815",
+   "utf8": true
+  },
+  {
+   "path": "Surge/mokuai/alidns.js",
+   "size": 1966,
+   "sha256": "3688ea038ae372ab827723f7f480db25470bed10b542b1fead28625cc0bd6fab",
+   "utf8": true
+  },
+  {
+   "path": "TuBiao/CaiYunTianQi.JPG",
+   "size": 31896,
+   "sha256": "b16e839ef7102e943076fb813b311a9d7108f21516c6f8cb7f5744e217808989",
+   "utf8": false
+  },
+  {
+   "path": "TuBiao/IMG_0555.jpeg",
+   "size": 26403,
+   "sha256": "2a6577332397b578bdf5a67fcd197424f84199d2318a29aa7964ce4cc9c8e801",
+   "utf8": false
+  },
+  {
+   "path": "TuBiao/IMG_7658.jpeg",
+   "size": 31764,
+   "sha256": "b45889dde88f4442b9f4cae68acdebf2a59a1bd2b245bf1368f0485f61d6d185",
+   "utf8": false
+  },
+  {
+   "path": "TuBiao/TuBiaoDingYue.json",
+   "size": 57485,
+   "sha256": "b2267ab01c4938b76b5e53098e56b1201a5f8e1d9fa1e869c5b1ed733a688397",
+   "utf8": true
+  },
+  {
+   "path": "TuBiao/Yuanyue.heic",
+   "size": 3199,
+   "sha256": "e905b054dcde6e8cfd386d05c18564d76468e5b953220b3a8cafbc3df6ec3f2c",
+   "utf8": false
+  },
+  {
+   "path": "TuBiao/Yuanyue.jpeg",
+   "size": 11161,
+   "sha256": "b691f70c4a236153d2295a28c9c3a30bba53f225b0f8ba6bbaa99354e87b0a82",
+   "utf8": false
+  },
+  {
+   "path": "TuBiao/ntPlayer.jpeg",
+   "size": 17116,
+   "sha256": "1902ac931cb7490352dc8cb1ba74fa17e24804532b3041e74d9460d8f0083687",
+   "utf8": false
+  },
+  {
+   "path": "TuBiao/shuoming.md",
+   "size": 8,
+   "sha256": "1c9d51199d90e2282223faf1a3ac8fb1ece23a05ce1ff5a2ffaa26a038f315cd",
+   "utf8": true
+  },
+  {
+   "path": "TuBiao/ximalaya.JPG",
+   "size": 31764,
+   "sha256": "b45889dde88f4442b9f4cae68acdebf2a59a1bd2b245bf1368f0485f61d6d185",
+   "utf8": false
+  },
+  {
+   "path": "av/Surge 俄罗斯克拉 去会员",
+   "size": 354,
+   "sha256": "db602738d91f5553fb45f9a7da19488ffb7db8cd526e9165b6adfbafd0a16df7",
+   "utf8": true
+  },
+  {
+   "path": "av/俄罗斯克拉",
+   "size": 355,
+   "sha256": "79f64db2f5845d00956cec0094c634573f7eea9ac450bbc616a9fd32ecede79d",
+   "utf8": true
+  },
+  {
+   "path": "caiyun.plugin",
+   "size": 11961,
+   "sha256": "39055ece39aecb6058bdb80bcde629fbe0426403884330a0e8aac914e6b1b38e",
+   "utf8": true
+  },
+  {
+   "path": "iFreeTime.conf",
+   "size": 1329,
+   "sha256": "9db2825f5cb4c0e793a2ba851ae6f42c9ea5581170186ff2e220290eb27cbf74",
+   "utf8": true
+  },
+  {
+   "path": "yidufenliu.snippet",
+   "size": 4809,
+   "sha256": "e19402e9b5edcee9e76a9083241efab1be42c72d6be18ad61aa569ee679b166d",
+   "utf8": true
+  },
+  {
+   "path": "书源常用分流规则.txt",
+   "size": 2257,
+   "sha256": "cb13353944b7f9841367e3d44221db23750923671049c97f8812314c73d6704c",
+   "utf8": true
+  },
+  {
+   "path": "听书音乐源30.json",
+   "size": 101513,
+   "sha256": "b8e1c9d71383d8403f54ec4108d5363af2e725018471d19a9d000ccd4a4b3ae3",
+   "utf8": true
+  },
+  {
+   "path": "小说源144.json",
+   "size": 3401794,
+   "sha256": "1e8e82d65198c75297f93070fc98795816f6018c4ab1827b002fbd8300778659",
+   "utf8": true
+  },
+  {
+   "path": "漫画源102.json",
+   "size": 601713,
+   "sha256": "aca442a31c2e3983724b38058907b61767ec671dbf8007fab126008f1632bac1",
+   "utf8": true
+  },
+  {
+   "path": "番茄.json",
+   "size": 11935,
+   "sha256": "a486c0c982a8adade7d92c89f3f45bdbeaaf2a1d2558f0e5877587df3f4c8d7c",
+   "utf8": true
+  },
+  {
+   "path": "阅读253书源.json",
+   "size": 4006077,
+   "sha256": "45d654295ba9b9045a01addcbf90895e243977257986a593038632c9c1792866",
+   "utf8": true
+  }
+ ]
+}
