@@ -1,10 +1,10 @@
 # Fork 快照合集
 
-Ian（ian-o19）55 個 fork 的程式碼快照，依分類 → 倉庫 → 上游整理。快照日期：2026-12-21（manual 於 2026-12-22 補入；Qure、-、wool_scripts、lige_icon 於 2026-12-23 補入；codeapp 於 2026-12-24 補入）。
+Ian（ian-o19）57 個 fork 的程式碼快照，依分類 → 倉庫 → 上游整理。快照日期：2026-12-21（manual 於 2026-12-22 補入；Qure、-、wool_scripts、lige_icon 於 2026-12-23 補入；codeapp 於 2026-12-24 補入；freefall、dsh-Go 於 2026-12-25 補入）。
 
 - 每個子目錄保留原倉庫的 LICENSE，授權以各子目錄為準。
 - 這是手動快照，不會自動跟上游同步；上游更新時需重新快照。比對基準是下方與 `manifests/` 記錄的 commit 與 SHA-256。
-- 體積較大的 13 個倉庫放在專屬倉庫 `fork-collection-<名稱>`，本倉庫只留指向說明。
+- 體積較大的 14 個倉庫放在專屬倉庫 `fork-collection-<名稱>`，本倉庫只留指向說明。
 - 推送工具限制：只能推送 UTF-8 文字檔（單次 16 MiB / 2,000 檔），二進位檔（圖片、.aar、字型等）無法經此通道推送；每個二進位檔的路徑、大小與 SHA-256 都記錄在 `manifests/`，完整內容仍在各自的 fork 倉庫。另外 GetSomeFries 有 2 個範例 JSON 因含疑似密鑰被推送通道攔截，未收入（路徑與雜湊在 manifests/GetSomeFries.json）。
 
 ## 代理客戶端與核心
@@ -68,6 +68,8 @@ Ian（ian-o19）55 個 fork 的程式碼快照，依分類 → 倉庫 → 上游
 | [rea](https://github.com/ian-o19/rea) | [morluto/rea](https://github.com/morluto/rea) | `601641751783` | [專屬倉庫](https://github.com/ian-o19/fork-collection-rea) |
 | [gemini-skills](https://github.com/ian-o19/gemini-skills) | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | `f4f25e3c8b55` | [gemini-skills/](./gemini-skills/) |
 | [codeapp](https://github.com/ian-o19/codeapp) | [thebaselab/codeapp](https://github.com/thebaselab/codeapp) | `5033a0d3fad3` | [專屬倉庫](https://github.com/ian-o19/fork-collection-codeapp) |
+| [freefall](https://github.com/ian-o19/freefall) | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | `6a7010af3c87` | [freefall/](./freefall/) |
+| [dsh-Go](https://github.com/ian-o19/dsh-Go) | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | `9a2c6fe1f132` | [專屬倉庫](https://github.com/ian-o19/fork-collection-dsh-Go) |
 
 ## Awesome 清單
 
